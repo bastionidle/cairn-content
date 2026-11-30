@@ -123,6 +123,10 @@
                 "iya",
                 "Iya"
               ],
+              "informal": [
+                "iya",
+                "Iya"
+              ],
               "glosses": {
                 "Yes": "Ya",
                 "Ya": "Yes"
@@ -162,6 +166,16 @@
                 "Tidak",
                 "Terima kasih"
               ],
+              "accepted": [
+                "Makasih",
+                "makasi",
+                "trims"
+              ],
+              "informal": [
+                "Makasih",
+                "makasi",
+                "trims"
+              ],
               "glosses": {
                 "Halo": "Hello",
                 "Selamat tinggal": "Goodbye (to someone leaving)",
@@ -195,34 +209,45 @@
               "id": "id-u1-l1-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
+              "prompt": "No",
+              "answer": "Tidak",
+              "accepted": [
+                "gak",
+                "nggak",
+                "ga",
+                "enggak"
+              ],
+              "informal": [
+                "gak",
+                "nggak",
+                "ga",
+                "enggak"
+              ],
+              "glosses": {
+                "No": "Tidak",
+                "Tidak": "No"
+              },
+              "vocabId": "id-tidak"
+            },
+            {
+              "id": "id-u1-l1-e10",
+              "type": "type",
+              "instruction": "Type the Indonesian.",
               "prompt": "Thank you",
               "answer": "Terima kasih",
               "accepted": [
-                "Makasih"
+                "Makasih",
+                "makasi",
+                "trims"
+              ],
+              "informal": [
+                "Makasih",
+                "makasi",
+                "trims"
               ],
               "glosses": {
                 "Thank you": "Terima kasih",
                 "Terima kasih": "Thank you"
-              }
-            },
-            {
-              "id": "id-u1-l1-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "Selamat tinggal",
-              "answer": "Goodbye (to someone leaving)",
-              "choices": [
-                "No",
-                "Goodbye (to someone leaving)",
-                "Thank you",
-                "Yes"
-              ],
-              "glosses": {
-                "No": "Tidak",
-                "Goodbye (to someone leaving)": "Selamat tinggal",
-                "Thank you": "Terima kasih",
-                "Yes": "Ya",
-                "Selamat tinggal": "Goodbye (to someone leaving)"
               }
             }
           ]
@@ -542,13 +567,18 @@
               "id": "id-u1-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Nice to meet you",
-              "answer": "Senang berkenalan",
+              "prompt": "I am fine",
+              "answer": "Saya baik-baik saja",
+              "accepted": [
+                "Saya baik-baik aja"
+              ],
+              "informal": [
+                "Saya baik-baik aja"
+              ],
               "glosses": {
-                "Nice to meet you": "Senang berkenalan",
-                "Senang berkenalan": "Nice to meet you"
-              },
-              "vocabId": "id-senang-berkenalan"
+                "I am fine": "Saya baik-baik saja",
+                "Saya baik-baik saja": "I am fine"
+              }
             },
             {
               "id": "id-u1-l3-e6",
@@ -1177,13 +1207,24 @@
               "id": "id-u2-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I don't know",
-              "answer": "Saya tidak tahu",
+              "prompt": "I do not speak Indonesian",
+              "answer": "Saya tidak bisa bahasa Indonesia",
+              "accepted": [
+                "Saya gak bisa bahasa Indonesia",
+                "Saya nggak bisa bahasa Indonesia",
+                "Saya ga bisa bahasa Indonesia",
+                "Saya enggak bisa bahasa Indonesia"
+              ],
+              "informal": [
+                "Saya gak bisa bahasa Indonesia",
+                "Saya nggak bisa bahasa Indonesia",
+                "Saya ga bisa bahasa Indonesia",
+                "Saya enggak bisa bahasa Indonesia"
+              ],
               "glosses": {
-                "I don't know": "Saya tidak tahu",
-                "Saya tidak tahu": "I don't know"
-              },
-              "vocabId": "id-saya-tidak-tahu"
+                "I do not speak Indonesian": "Saya tidak bisa bahasa Indonesia",
+                "Saya tidak bisa bahasa Indonesia": "I do not speak Indonesian"
+              }
             },
             {
               "id": "id-u2-l3-e6",
@@ -1253,12 +1294,25 @@
               "id": "id-u2-l3-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I speak a little Indonesian",
-              "answer": "Saya bisa sedikit bahasa Indonesia",
+              "prompt": "I don't know",
+              "answer": "Saya tidak tahu",
+              "accepted": [
+                "Saya gak tahu",
+                "Saya nggak tahu",
+                "Saya ga tahu",
+                "Saya enggak tahu"
+              ],
+              "informal": [
+                "Saya gak tahu",
+                "Saya nggak tahu",
+                "Saya ga tahu",
+                "Saya enggak tahu"
+              ],
               "glosses": {
-                "I speak a little Indonesian": "Saya bisa sedikit bahasa Indonesia",
-                "Saya bisa sedikit bahasa Indonesia": "I speak a little Indonesian"
-              }
+                "I don't know": "Saya tidak tahu",
+                "Saya tidak tahu": "I don't know"
+              },
+              "vocabId": "id-saya-tidak-tahu"
             },
             {
               "id": "id-u2-l3-e10",
@@ -2442,6 +2496,18 @@
               "instruction": "Type the Indonesian.",
               "prompt": "Not spicy",
               "answer": "Tidak pedas",
+              "accepted": [
+                "gak pedas",
+                "nggak pedas",
+                "ga pedas",
+                "enggak pedas"
+              ],
+              "informal": [
+                "gak pedas",
+                "nggak pedas",
+                "ga pedas",
+                "enggak pedas"
+              ],
               "glosses": {
                 "Not spicy": "Tidak pedas",
                 "Tidak pedas": "Not spicy"
@@ -2517,11 +2583,23 @@
               "id": "id-u4-l3-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I want coffee",
-              "answer": "Saya mau kopi",
+              "prompt": "I don't want meat",
+              "answer": "Saya tidak mau daging",
+              "accepted": [
+                "Saya gak mau daging",
+                "Saya nggak mau daging",
+                "Saya ga mau daging",
+                "Saya enggak mau daging"
+              ],
+              "informal": [
+                "Saya gak mau daging",
+                "Saya nggak mau daging",
+                "Saya ga mau daging",
+                "Saya enggak mau daging"
+              ],
               "glosses": {
-                "I want coffee": "Saya mau kopi",
-                "Saya mau kopi": "I want coffee"
+                "I don't want meat": "Saya tidak mau daging",
+                "Saya tidak mau daging": "I don't want meat"
               }
             },
             {
@@ -4349,13 +4427,19 @@
               "id": "id-u7-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "breakfast",
-              "answer": "sarapan",
+              "prompt": "I already had breakfast",
+              "answer": "Saya sudah sarapan",
+              "accepted": [
+                "Saya udah sarapan"
+              ],
+              "informal": [
+                "Saya udah sarapan"
+              ],
               "glosses": {
-                "breakfast": "sarapan",
-                "sarapan": "breakfast"
+                "I already had breakfast": "Saya sudah sarapan",
+                "Saya sudah sarapan": "I already had breakfast"
               },
-              "vocabId": "id-sarapan"
+              "vocabId": "id-saya-sudah-sarapan"
             },
             {
               "id": "id-u7-l3-e6",
@@ -4375,8 +4459,7 @@
                 "I already had breakfast": "Saya sudah sarapan",
                 "breakfast": "sarapan",
                 "Saya sudah sarapan": "I already had breakfast"
-              },
-              "vocabId": "id-saya-sudah-sarapan"
+              }
             },
             {
               "id": "id-u7-l3-e7",
@@ -4981,13 +5064,24 @@
               "id": "id-u8-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Call a doctor",
-              "answer": "Panggil dokter",
+              "prompt": "I don't understand",
+              "answer": "Saya tidak mengerti",
+              "accepted": [
+                "Saya gak mengerti",
+                "Saya nggak mengerti",
+                "Saya ga mengerti",
+                "Saya enggak mengerti"
+              ],
+              "informal": [
+                "Saya gak mengerti",
+                "Saya nggak mengerti",
+                "Saya ga mengerti",
+                "Saya enggak mengerti"
+              ],
               "glosses": {
-                "Call a doctor": "Panggil dokter",
-                "Panggil dokter": "Call a doctor"
-              },
-              "vocabId": "id-panggil-dokter"
+                "I don't understand": "Saya tidak mengerti",
+                "Saya tidak mengerti": "I don't understand"
+              }
             },
             {
               "id": "id-u8-l3-e6",
@@ -5044,12 +5138,25 @@
               ],
               "bank": [
                 "bahasa",
-                "bantuannya",
                 "atas",
-                "Panggil",
-                "Terima",
+                "trims",
                 "kasih",
-                "hilang"
+                "Panggil",
+                "makasih",
+                "hilang",
+                "makasi",
+                "Terima",
+                "bantuannya"
+              ],
+              "accepted": [
+                "makasih atas bantuannya",
+                "makasi atas bantuannya",
+                "trims atas bantuannya"
+              ],
+              "informal": [
+                "makasih atas bantuannya",
+                "makasi atas bantuannya",
+                "trims atas bantuannya"
               ],
               "glosses": {
                 "Terima kasih atas bantuannya": "Thank you for your help",
@@ -5060,11 +5167,21 @@
               "id": "id-u8-l3-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Help!",
-              "answer": "Tolong!",
+              "prompt": "Thank you for your help",
+              "answer": "Terima kasih atas bantuannya",
+              "accepted": [
+                "makasih atas bantuannya",
+                "makasi atas bantuannya",
+                "trims atas bantuannya"
+              ],
+              "informal": [
+                "makasih atas bantuannya",
+                "makasi atas bantuannya",
+                "trims atas bantuannya"
+              ],
               "glosses": {
-                "Help!": "Tolong!",
-                "Tolong!": "Help!"
+                "Thank you for your help": "Terima kasih atas bantuannya",
+                "Terima kasih atas bantuannya": "Thank you for your help"
               }
             },
             {
@@ -5074,16 +5191,16 @@
               "spoken": "Saya tidak mengerti",
               "answer": "I don't understand",
               "choices": [
-                "I don't understand",
-                "Do you speak English?",
-                "Help!",
-                "Call a doctor"
+                "I need help",
+                "The shop is closed",
+                "My passport is lost",
+                "I don't understand"
               ],
               "glosses": {
+                "I need help": "Saya butuh bantuan",
+                "The shop is closed": "Tokonya tutup",
+                "My passport is lost": "Paspor saya hilang",
                 "I don't understand": "Saya tidak mengerti",
-                "Do you speak English?": "Apakah kamu bisa bahasa Inggris?",
-                "Help!": "Tolong!",
-                "Call a doctor": "Panggil dokter",
                 "Saya tidak mengerti": "I don't understand"
               }
             }
@@ -5622,13 +5739,24 @@
               "id": "id-u9-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "It is orange",
-              "answer": "Itu oranye",
+              "prompt": "I don't like pink",
+              "answer": "Saya tidak suka merah muda",
+              "accepted": [
+                "Saya gak suka merah muda",
+                "Saya nggak suka merah muda",
+                "Saya ga suka merah muda",
+                "Saya enggak suka merah muda"
+              ],
+              "informal": [
+                "Saya gak suka merah muda",
+                "Saya nggak suka merah muda",
+                "Saya ga suka merah muda",
+                "Saya enggak suka merah muda"
+              ],
               "glosses": {
-                "It is orange": "Itu oranye",
-                "Itu oranye": "It is orange"
-              },
-              "vocabId": "id-itu-oranye"
+                "I don't like pink": "Saya tidak suka merah muda",
+                "Saya tidak suka merah muda": "I don't like pink"
+              }
             },
             {
               "id": "id-u9-l3-e6",
@@ -6262,13 +6390,22 @@
               "id": "id-u10-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I will take the coat",
-              "answer": "Saya ambil mantelnya",
+              "prompt": "Thank you, I am just looking",
+              "answer": "Terima kasih, saya hanya melihat-lihat",
+              "accepted": [
+                "makasih, saya hanya melihat-lihat",
+                "makasi, saya hanya melihat-lihat",
+                "trims, saya hanya melihat-lihat"
+              ],
+              "informal": [
+                "makasih, saya hanya melihat-lihat",
+                "makasi, saya hanya melihat-lihat",
+                "trims, saya hanya melihat-lihat"
+              ],
               "glosses": {
-                "I will take the coat": "Saya ambil mantelnya",
-                "Saya ambil mantelnya": "I will take the coat"
-              },
-              "vocabId": "id-saya-ambil-mantelnya"
+                "Thank you, I am just looking": "Terima kasih, saya hanya melihat-lihat",
+                "Terima kasih, saya hanya melihat-lihat": "Thank you, I am just looking"
+              }
             },
             {
               "id": "id-u10-l3-e6",
@@ -6325,14 +6462,27 @@
                 "melihat-lihat"
               ],
               "bank": [
-                "ukuran",
+                "makasih",
                 "hanya",
-                "Ada",
+                "ukuran",
+                "Berapa",
                 "melihat-lihat",
                 "Terima",
                 "kasih",
-                "Berapa",
-                "saya"
+                "Ada",
+                "saya",
+                "makasi",
+                "trims"
+              ],
+              "accepted": [
+                "makasih, saya hanya melihat-lihat",
+                "makasi, saya hanya melihat-lihat",
+                "trims, saya hanya melihat-lihat"
+              ],
+              "informal": [
+                "makasih, saya hanya melihat-lihat",
+                "makasi, saya hanya melihat-lihat",
+                "trims, saya hanya melihat-lihat"
               ],
               "glosses": {
                 "Terima kasih, saya hanya melihat-lihat": "Thank you, I am just looking",
@@ -6902,13 +7052,24 @@
               "id": "id-u11-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I like the sun",
-              "answer": "Saya suka matahari",
+              "prompt": "I don't like the rain",
+              "answer": "Saya tidak suka hujan",
+              "accepted": [
+                "Saya gak suka hujan",
+                "Saya nggak suka hujan",
+                "Saya ga suka hujan",
+                "Saya enggak suka hujan"
+              ],
+              "informal": [
+                "Saya gak suka hujan",
+                "Saya nggak suka hujan",
+                "Saya ga suka hujan",
+                "Saya enggak suka hujan"
+              ],
               "glosses": {
-                "I like the sun": "Saya suka matahari",
-                "Saya suka matahari": "I like the sun"
-              },
-              "vocabId": "id-saya-suka-matahari"
+                "I don't like the rain": "Saya tidak suka hujan",
+                "Saya tidak suka hujan": "I don't like the rain"
+              }
             },
             {
               "id": "id-u11-l3-e6",
@@ -6963,13 +7124,20 @@
                 "saja"
               ],
               "bank": [
-                "Saya",
+                "saja",
+                "aja",
                 "Tinggal",
                 "cerah",
                 "di",
                 "Besok",
                 "rumah",
-                "saja"
+                "Saya"
+              ],
+              "accepted": [
+                "Tinggal di rumah aja"
+              ],
+              "informal": [
+                "Tinggal di rumah aja"
               ],
               "glosses": {
                 "Tinggal di rumah saja": "Stay at home",
@@ -6980,11 +7148,17 @@
               "id": "id-u11-l3-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Take a coat",
-              "answer": "Bawa mantel",
+              "prompt": "Stay at home",
+              "answer": "Tinggal di rumah saja",
+              "accepted": [
+                "Tinggal di rumah aja"
+              ],
+              "informal": [
+                "Tinggal di rumah aja"
+              ],
               "glosses": {
-                "Take a coat": "Bawa mantel",
-                "Bawa mantel": "Take a coat"
+                "Stay at home": "Tinggal di rumah saja",
+                "Tinggal di rumah saja": "Stay at home"
               }
             },
             {
@@ -6994,16 +7168,16 @@
               "spoken": "Saya perlu payung",
               "answer": "I need an umbrella",
               "choices": [
-                "Take a coat",
-                "It is raining and it is cold",
                 "I need an umbrella",
-                "I don't like the rain"
+                "Take a coat",
+                "I like the sun",
+                "Tomorrow it will be sunny"
               ],
               "glosses": {
-                "Take a coat": "Bawa mantel",
-                "It is raining and it is cold": "Hujan dan dingin",
                 "I need an umbrella": "Saya perlu payung",
-                "I don't like the rain": "Saya tidak suka hujan",
+                "Take a coat": "Bawa mantel",
+                "I like the sun": "Saya suka matahari",
+                "Tomorrow it will be sunny": "Besok cuacanya cerah",
                 "Saya perlu payung": "I need an umbrella"
               }
             }
@@ -7964,13 +8138,18 @@
               "id": "id-u13-l2-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "It hurts here",
-              "answer": "Sakitnya di sini",
+              "prompt": "I feel better",
+              "answer": "Saya sudah lebih baik",
+              "accepted": [
+                "Saya udah lebih baik"
+              ],
+              "informal": [
+                "Saya udah lebih baik"
+              ],
               "glosses": {
-                "It hurts here": "Sakitnya di sini",
-                "Sakitnya di sini": "It hurts here"
-              },
-              "vocabId": "id-sakitnya-di-sini"
+                "I feel better": "Saya sudah lebih baik",
+                "Saya sudah lebih baik": "I feel better"
+              }
             },
             {
               "id": "id-u13-l2-e6",
@@ -8174,13 +8353,24 @@
               "id": "id-u13-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "My foot hurts",
-              "answer": "Kaki saya sakit",
+              "prompt": "I don't feel well",
+              "answer": "Saya tidak enak badan",
+              "accepted": [
+                "Saya gak enak badan",
+                "Saya nggak enak badan",
+                "Saya ga enak badan",
+                "Saya enggak enak badan"
+              ],
+              "informal": [
+                "Saya gak enak badan",
+                "Saya nggak enak badan",
+                "Saya ga enak badan",
+                "Saya enggak enak badan"
+              ],
               "glosses": {
-                "My foot hurts": "Kaki saya sakit",
-                "Kaki saya sakit": "My foot hurts"
-              },
-              "vocabId": "id-kaki-saya-sakit"
+                "I don't feel well": "Saya tidak enak badan",
+                "Saya tidak enak badan": "I don't feel well"
+              }
             },
             {
               "id": "id-u13-l3-e6",
@@ -8233,12 +8423,25 @@
                 "Dokter"
               ],
               "bank": [
-                "sakitnya",
                 "kasih",
-                "panggil",
-                "Terima",
                 "badan",
-                "Dokter"
+                "makasih",
+                "Dokter",
+                "makasi",
+                "sakitnya",
+                "trims",
+                "Terima",
+                "panggil"
+              ],
+              "accepted": [
+                "makasih, Dokter",
+                "makasi, Dokter",
+                "trims, Dokter"
+              ],
+              "informal": [
+                "makasih, Dokter",
+                "makasi, Dokter",
+                "trims, Dokter"
               ],
               "glosses": {
                 "Terima kasih, Dokter": "Thank you, doctor",
@@ -8250,11 +8453,21 @@
               "id": "id-u13-l3-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Where is the hospital?",
-              "answer": "Di mana rumah sakitnya?",
+              "prompt": "Thank you, doctor",
+              "answer": "Terima kasih, Dokter",
+              "accepted": [
+                "makasih, Dokter",
+                "makasi, Dokter",
+                "trims, Dokter"
+              ],
+              "informal": [
+                "makasih, Dokter",
+                "makasi, Dokter",
+                "trims, Dokter"
+              ],
               "glosses": {
-                "Where is the hospital?": "Di mana rumah sakitnya?",
-                "Di mana rumah sakitnya?": "Where is the hospital?"
+                "Thank you, doctor": "Terima kasih, Dokter",
+                "Terima kasih, Dokter": "Thank you, doctor"
               }
             },
             {
@@ -8264,16 +8477,16 @@
               "spoken": "Saya perlu obat",
               "answer": "I need medicine",
               "choices": [
-                "I need medicine",
+                "I don't feel well",
                 "Where is the hospital?",
-                "Can you help me?",
-                "I am allergic to nuts"
+                "Thank you, doctor",
+                "I need medicine"
               ],
               "glosses": {
-                "I need medicine": "Saya perlu obat",
+                "I don't feel well": "Saya tidak enak badan",
                 "Where is the hospital?": "Di mana rumah sakitnya?",
-                "Can you help me?": "Bisakah kamu membantu saya?",
-                "I am allergic to nuts": "Saya alergi kacang",
+                "Thank you, doctor": "Terima kasih, Dokter",
+                "I need medicine": "Saya perlu obat",
                 "Saya perlu obat": "I need medicine"
               }
             }
@@ -8599,11 +8812,23 @@
               "id": "id-u14-l2-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "That is too expensive",
-              "answer": "Itu terlalu mahal",
+              "prompt": "I don't have cash",
+              "answer": "Saya tidak punya uang tunai",
+              "accepted": [
+                "Saya gak punya uang tunai",
+                "Saya nggak punya uang tunai",
+                "Saya ga punya uang tunai",
+                "Saya enggak punya uang tunai"
+              ],
+              "informal": [
+                "Saya gak punya uang tunai",
+                "Saya nggak punya uang tunai",
+                "Saya ga punya uang tunai",
+                "Saya enggak punya uang tunai"
+              ],
               "glosses": {
-                "That is too expensive": "Itu terlalu mahal",
-                "Itu terlalu mahal": "That is too expensive"
+                "I don't have cash": "Saya tidak punya uang tunai",
+                "Saya tidak punya uang tunai": "I don't have cash"
               }
             },
             {
@@ -8638,6 +8863,18 @@
                 "Bonnya ada?",
                 "Yang ini lebih murah"
               ],
+              "accepted": [
+                "Saya gak punya uang tunai",
+                "Saya nggak punya uang tunai",
+                "Saya ga punya uang tunai",
+                "Saya enggak punya uang tunai"
+              ],
+              "informal": [
+                "Saya gak punya uang tunai",
+                "Saya nggak punya uang tunai",
+                "Saya ga punya uang tunai",
+                "Saya enggak punya uang tunai"
+              ],
               "glosses": {
                 "Uang kembaliannya tidak usah": "Keep the change",
                 "Saya tidak punya uang tunai": "I don't have cash",
@@ -8659,12 +8896,28 @@
               ],
               "bank": [
                 "Uang",
+                "kembaliannya",
+                "ga",
                 "tunai",
                 "Berapa",
-                "tidak",
+                "enggak",
+                "nggak",
                 "ini",
-                "kembaliannya",
-                "usah"
+                "tidak",
+                "usah",
+                "gak"
+              ],
+              "accepted": [
+                "Uang kembaliannya gak usah",
+                "Uang kembaliannya nggak usah",
+                "Uang kembaliannya ga usah",
+                "Uang kembaliannya enggak usah"
+              ],
+              "informal": [
+                "Uang kembaliannya gak usah",
+                "Uang kembaliannya nggak usah",
+                "Uang kembaliannya ga usah",
+                "Uang kembaliannya enggak usah"
               ],
               "glosses": {
                 "Uang kembaliannya tidak usah": "Keep the change",
@@ -8675,11 +8928,23 @@
               "id": "id-u14-l2-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "How much is it?",
-              "answer": "Berapa harganya?",
+              "prompt": "Keep the change",
+              "answer": "Uang kembaliannya tidak usah",
+              "accepted": [
+                "Uang kembaliannya gak usah",
+                "Uang kembaliannya nggak usah",
+                "Uang kembaliannya ga usah",
+                "Uang kembaliannya enggak usah"
+              ],
+              "informal": [
+                "Uang kembaliannya gak usah",
+                "Uang kembaliannya nggak usah",
+                "Uang kembaliannya ga usah",
+                "Uang kembaliannya enggak usah"
+              ],
               "glosses": {
-                "How much is it?": "Berapa harganya?",
-                "Berapa harganya?": "How much is it?"
+                "Keep the change": "Uang kembaliannya tidak usah",
+                "Uang kembaliannya tidak usah": "Keep the change"
               }
             },
             {
@@ -8690,15 +8955,15 @@
               "answer": "It is ten thousand",
               "choices": [
                 "How much is it?",
-                "I don't have cash",
+                "I pay by card",
                 "It is ten thousand",
-                "Keep the change"
+                "I don't have cash"
               ],
               "glosses": {
                 "How much is it?": "Berapa harganya?",
-                "I don't have cash": "Saya tidak punya uang tunai",
+                "I pay by card": "Saya bayar pakai kartu",
                 "It is ten thousand": "Harganya sepuluh ribu",
-                "Keep the change": "Uang kembaliannya tidak usah",
+                "I don't have cash": "Saya tidak punya uang tunai",
                 "Harganya sepuluh ribu": "It is ten thousand"
               }
             }
@@ -9451,11 +9716,23 @@
               "id": "id-u15-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "We have class on Monday",
-              "answer": "Kami ada kelas hari Senin",
+              "prompt": "I don't work tomorrow",
+              "answer": "Besok saya tidak bekerja",
+              "accepted": [
+                "Besok saya gak bekerja",
+                "Besok saya nggak bekerja",
+                "Besok saya ga bekerja",
+                "Besok saya enggak bekerja"
+              ],
+              "informal": [
+                "Besok saya gak bekerja",
+                "Besok saya nggak bekerja",
+                "Besok saya ga bekerja",
+                "Besok saya enggak bekerja"
+              ],
               "glosses": {
-                "We have class on Monday": "Kami ada kelas hari Senin",
-                "Kami ada kelas hari Senin": "We have class on Monday"
+                "I don't work tomorrow": "Besok saya tidak bekerja",
+                "Besok saya tidak bekerja": "I don't work tomorrow"
               }
             },
             {
@@ -9879,13 +10156,25 @@
               "id": "id-u16-l2-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I go for a walk",
-              "answer": "Saya jalan-jalan",
+              "prompt": "I don't play sport",
+              "answer": "Saya tidak berolahraga",
+              "accepted": [
+                "Saya gak berolahraga",
+                "Saya nggak berolahraga",
+                "Saya ga berolahraga",
+                "Saya enggak berolahraga"
+              ],
+              "informal": [
+                "Saya gak berolahraga",
+                "Saya nggak berolahraga",
+                "Saya ga berolahraga",
+                "Saya enggak berolahraga"
+              ],
               "glosses": {
-                "I go for a walk": "Saya jalan-jalan",
-                "Saya jalan-jalan": "I go for a walk"
+                "I don't play sport": "Saya tidak berolahraga",
+                "Saya tidak berolahraga": "I don't play sport"
               },
-              "vocabId": "id-saya-jalan-jalan"
+              "vocabId": "id-saya-tidak-berolahraga"
             },
             {
               "id": "id-u16-l2-e6",
@@ -9920,13 +10209,24 @@
                 "Saya tidak berolahraga",
                 "Saya jalan-jalan"
               ],
+              "accepted": [
+                "Saya gak berolahraga",
+                "Saya nggak berolahraga",
+                "Saya ga berolahraga",
+                "Saya enggak berolahraga"
+              ],
+              "informal": [
+                "Saya gak berolahraga",
+                "Saya nggak berolahraga",
+                "Saya ga berolahraga",
+                "Saya enggak berolahraga"
+              ],
               "glosses": {
                 "Saya membaca pada sore hari": "I read in the evening",
                 "Saya suka musik": "I like music",
                 "Saya tidak berolahraga": "I don't play sport",
                 "Saya jalan-jalan": "I go for a walk"
-              },
-              "vocabId": "id-saya-tidak-berolahraga"
+              }
             },
             {
               "id": "id-u16-l2-e8",
@@ -11368,13 +11668,25 @@
               "id": "id-u18-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I agree",
-              "answer": "Saya setuju",
+              "prompt": "I don't agree",
+              "answer": "Saya tidak setuju",
+              "accepted": [
+                "Saya gak setuju",
+                "Saya nggak setuju",
+                "Saya ga setuju",
+                "Saya enggak setuju"
+              ],
+              "informal": [
+                "Saya gak setuju",
+                "Saya nggak setuju",
+                "Saya ga setuju",
+                "Saya enggak setuju"
+              ],
               "glosses": {
-                "I agree": "Saya setuju",
-                "Saya setuju": "I agree"
+                "I don't agree": "Saya tidak setuju",
+                "Saya tidak setuju": "I don't agree"
               },
-              "vocabId": "id-saya-setuju"
+              "vocabId": "id-saya-tidak-setuju"
             },
             {
               "id": "id-u18-l3-e6",
@@ -11394,8 +11706,7 @@
                 "I think it is bad": "Menurut saya ini buruk",
                 "I don't agree": "Saya tidak setuju",
                 "Saya tidak setuju": "I don't agree"
-              },
-              "vocabId": "id-saya-tidak-setuju"
+              }
             },
             {
               "id": "id-u18-l3-e7",
@@ -11588,11 +11899,23 @@
               "id": "id-u19-l1-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "They are watching a film",
-              "answer": "Mereka sedang menonton film",
+              "prompt": "I am not sleeping",
+              "answer": "Saya tidak sedang tidur",
+              "accepted": [
+                "Saya gak sedang tidur",
+                "Saya nggak sedang tidur",
+                "Saya ga sedang tidur",
+                "Saya enggak sedang tidur"
+              ],
+              "informal": [
+                "Saya gak sedang tidur",
+                "Saya nggak sedang tidur",
+                "Saya ga sedang tidur",
+                "Saya enggak sedang tidur"
+              ],
               "glosses": {
-                "They are watching a film": "Mereka sedang menonton film",
-                "Mereka sedang menonton film": "They are watching a film"
+                "I am not sleeping": "Saya tidak sedang tidur",
+                "Saya tidak sedang tidur": "I am not sleeping"
               }
             },
             {
@@ -11802,11 +12125,23 @@
               "id": "id-u19-l2-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "We eat together on Friday",
-              "answer": "Kami makan bersama hari Jumat",
+              "prompt": "I never work on Sunday",
+              "answer": "Saya tidak pernah bekerja hari Minggu",
+              "accepted": [
+                "Saya gak pernah bekerja hari Minggu",
+                "Saya nggak pernah bekerja hari Minggu",
+                "Saya ga pernah bekerja hari Minggu",
+                "Saya enggak pernah bekerja hari Minggu"
+              ],
+              "informal": [
+                "Saya gak pernah bekerja hari Minggu",
+                "Saya nggak pernah bekerja hari Minggu",
+                "Saya ga pernah bekerja hari Minggu",
+                "Saya enggak pernah bekerja hari Minggu"
+              ],
               "glosses": {
-                "We eat together on Friday": "Kami makan bersama hari Jumat",
-                "Kami makan bersama hari Jumat": "We eat together on Friday"
+                "I never work on Sunday": "Saya tidak pernah bekerja hari Minggu",
+                "Saya tidak pernah bekerja hari Minggu": "I never work on Sunday"
               }
             },
             {
@@ -11864,15 +12199,31 @@
                 "Minggu"
               ],
               "bank": [
-                "tidak",
-                "hari",
-                "Jumat",
-                "bekerja",
-                "membaca",
-                "Saya",
                 "setiap",
+                "ga",
+                "hari",
+                "enggak",
+                "membaca",
+                "nggak",
+                "bekerja",
+                "Saya",
+                "tidak",
                 "Minggu",
+                "gak",
+                "Jumat",
                 "pernah"
+              ],
+              "accepted": [
+                "Saya gak pernah bekerja hari Minggu",
+                "Saya nggak pernah bekerja hari Minggu",
+                "Saya ga pernah bekerja hari Minggu",
+                "Saya enggak pernah bekerja hari Minggu"
+              ],
+              "informal": [
+                "Saya gak pernah bekerja hari Minggu",
+                "Saya nggak pernah bekerja hari Minggu",
+                "Saya ga pernah bekerja hari Minggu",
+                "Saya enggak pernah bekerja hari Minggu"
               ],
               "glosses": {
                 "Saya tidak pernah bekerja hari Minggu": "I never work on Sunday",
@@ -11897,16 +12248,16 @@
               "spoken": "setiap pagi",
               "answer": "every morning",
               "choices": [
-                "I work every week",
                 "I never work on Sunday",
-                "I always drink coffee",
-                "every morning"
+                "every morning",
+                "We eat together on Friday",
+                "I work every week"
               ],
               "glosses": {
-                "I work every week": "Saya bekerja setiap minggu",
                 "I never work on Sunday": "Saya tidak pernah bekerja hari Minggu",
-                "I always drink coffee": "Saya selalu minum kopi",
                 "every morning": "setiap pagi",
+                "We eat together on Friday": "Kami makan bersama hari Jumat",
+                "I work every week": "Saya bekerja setiap minggu",
                 "setiap pagi": "every morning"
               }
             }
@@ -12194,12 +12545,19 @@
                 "makan"
               ],
               "bank": [
-                "tidur",
                 "minum",
+                "udah",
                 "Kemarin",
                 "sudah",
+                "tidur",
                 "Saya",
                 "makan"
+              ],
+              "accepted": [
+                "Saya udah makan"
+              ],
+              "informal": [
+                "Saya udah makan"
               ],
               "glosses": {
                 "Saya sudah makan": "I already ate",
@@ -12244,13 +12602,19 @@
               "id": "id-u20-l1-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I already worked",
-              "answer": "Saya sudah bekerja",
+              "prompt": "already",
+              "answer": "sudah",
+              "accepted": [
+                "udah"
+              ],
+              "informal": [
+                "udah"
+              ],
               "glosses": {
-                "I already worked": "Saya sudah bekerja",
-                "Saya sudah bekerja": "I already worked"
+                "already": "sudah",
+                "sudah": "already"
               },
-              "vocabId": "id-saya-sudah-bekerja"
+              "note": "Sudah marks that something is done. It is the usual way to talk about the past."
             },
             {
               "id": "id-u20-l1-e6",
@@ -12284,6 +12648,12 @@
                 "Saya sudah pergi",
                 "Saya sudah tidur",
                 "Saya sudah bekerja"
+              ],
+              "accepted": [
+                "Saya udah pergi"
+              ],
+              "informal": [
+                "Saya udah pergi"
               ],
               "glosses": {
                 "kemarin": "yesterday",
@@ -12323,33 +12693,36 @@
               "id": "id-u20-l1-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "yesterday",
-              "answer": "kemarin",
-              "glosses": {
-                "yesterday": "kemarin",
-                "kemarin": "yesterday"
-              }
-            },
-            {
-              "id": "id-u20-l1-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "sudah",
-              "answer": "already",
-              "choices": [
-                "I already drank",
-                "I already slept",
-                "I already ate",
-                "already"
+              "prompt": "I already drank",
+              "answer": "Saya sudah minum",
+              "accepted": [
+                "Saya udah minum"
+              ],
+              "informal": [
+                "Saya udah minum"
               ],
               "glosses": {
                 "I already drank": "Saya sudah minum",
-                "I already slept": "Saya sudah tidur",
-                "I already ate": "Saya sudah makan",
-                "already": "sudah",
-                "sudah": "already"
+                "Saya sudah minum": "I already drank"
               },
-              "note": "Sudah marks that something is done. It is the usual way to talk about the past."
+              "vocabId": "id-saya-sudah-minum"
+            },
+            {
+              "id": "id-u20-l1-e10",
+              "type": "type",
+              "instruction": "Type the Indonesian.",
+              "prompt": "I already went",
+              "answer": "Saya sudah pergi",
+              "accepted": [
+                "Saya udah pergi"
+              ],
+              "informal": [
+                "Saya udah pergi"
+              ],
+              "glosses": {
+                "I already went": "Saya sudah pergi",
+                "Saya sudah pergi": "I already went"
+              }
             }
           ]
         },
@@ -12459,12 +12832,25 @@
               "id": "id-u20-l2-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "She went to work",
-              "answer": "Dia pergi ke kantor",
+              "prompt": "I didn't go",
+              "answer": "Saya tidak pergi",
+              "accepted": [
+                "Saya gak pergi",
+                "Saya nggak pergi",
+                "Saya ga pergi",
+                "Saya enggak pergi"
+              ],
+              "informal": [
+                "Saya gak pergi",
+                "Saya nggak pergi",
+                "Saya ga pergi",
+                "Saya enggak pergi"
+              ],
               "glosses": {
-                "She went to work": "Dia pergi ke kantor",
-                "Dia pergi ke kantor": "She went to work"
-              }
+                "I didn't go": "Saya tidak pergi",
+                "Saya tidak pergi": "I didn't go"
+              },
+              "vocabId": "id-saya-tidak-pergi"
             },
             {
               "id": "id-u20-l2-e6",
@@ -12498,13 +12884,24 @@
                 "Saya pergi ke sekolah",
                 "Kami pergi ke taman"
               ],
+              "accepted": [
+                "Saya gak pergi",
+                "Saya nggak pergi",
+                "Saya ga pergi",
+                "Saya enggak pergi"
+              ],
+              "informal": [
+                "Saya gak pergi",
+                "Saya nggak pergi",
+                "Saya ga pergi",
+                "Saya enggak pergi"
+              ],
               "glosses": {
                 "Saya pulang": "I went home",
                 "Saya tidak pergi": "I didn't go",
                 "Saya pergi ke sekolah": "I went to school",
                 "Kami pergi ke taman": "We went to the park"
-              },
-              "vocabId": "id-saya-tidak-pergi"
+              }
             },
             {
               "id": "id-u20-l2-e8",
@@ -12671,13 +13068,24 @@
               "id": "id-u20-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Yesterday I was tired",
-              "answer": "Kemarin saya lelah",
+              "prompt": "I didn't eat meat",
+              "answer": "Saya tidak makan daging",
+              "accepted": [
+                "Saya gak makan daging",
+                "Saya nggak makan daging",
+                "Saya ga makan daging",
+                "Saya enggak makan daging"
+              ],
+              "informal": [
+                "Saya gak makan daging",
+                "Saya nggak makan daging",
+                "Saya ga makan daging",
+                "Saya enggak makan daging"
+              ],
               "glosses": {
-                "Yesterday I was tired": "Kemarin saya lelah",
-                "Kemarin saya lelah": "Yesterday I was tired"
-              },
-              "vocabId": "id-kemarin-saya-lelah"
+                "I didn't eat meat": "Saya tidak makan daging",
+                "Saya tidak makan daging": "I didn't eat meat"
+              }
             },
             {
               "id": "id-u20-l3-e6",
@@ -12892,13 +13300,18 @@
               "id": "id-u21-l1-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I arrived late",
-              "answer": "Saya datang terlambat",
+              "prompt": "My colleague was already there",
+              "answer": "Rekan kerja saya sudah ada di sana",
+              "accepted": [
+                "Rekan kerja saya udah ada di sana"
+              ],
+              "informal": [
+                "Rekan kerja saya udah ada di sana"
+              ],
               "glosses": {
-                "I arrived late": "Saya datang terlambat",
-                "Saya datang terlambat": "I arrived late"
-              },
-              "vocabId": "id-saya-datang-terlambat"
+                "My colleague was already there": "Rekan kerja saya sudah ada di sana",
+                "Rekan kerja saya sudah ada di sana": "My colleague was already there"
+              }
             },
             {
               "id": "id-u21-l1-e6",
@@ -13314,6 +13727,18 @@
               "instruction": "Type the Indonesian.",
               "prompt": "I didn't sleep well",
               "answer": "Saya tidak tidur nyenyak",
+              "accepted": [
+                "Saya gak tidur nyenyak",
+                "Saya nggak tidur nyenyak",
+                "Saya ga tidur nyenyak",
+                "Saya enggak tidur nyenyak"
+              ],
+              "informal": [
+                "Saya gak tidur nyenyak",
+                "Saya nggak tidur nyenyak",
+                "Saya ga tidur nyenyak",
+                "Saya enggak tidur nyenyak"
+              ],
               "glosses": {
                 "I didn't sleep well": "Saya tidak tidur nyenyak",
                 "Saya tidak tidur nyenyak": "I didn't sleep well"
@@ -13745,6 +14170,18 @@
               "instruction": "Type the Indonesian.",
               "prompt": "I am not going to work",
               "answer": "Saya tidak akan bekerja",
+              "accepted": [
+                "Saya gak akan bekerja",
+                "Saya nggak akan bekerja",
+                "Saya ga akan bekerja",
+                "Saya enggak akan bekerja"
+              ],
+              "informal": [
+                "Saya gak akan bekerja",
+                "Saya nggak akan bekerja",
+                "Saya ga akan bekerja",
+                "Saya enggak akan bekerja"
+              ],
               "glosses": {
                 "I am not going to work": "Saya tidak akan bekerja",
                 "Saya tidak akan bekerja": "I am not going to work"
@@ -14391,11 +14828,23 @@
               "id": "id-u23-l2-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "She takes a coat because it is cold",
-              "answer": "Dia memakai mantel karena dingin",
+              "prompt": "I don't buy it because it is expensive",
+              "answer": "Saya tidak membelinya karena mahal",
+              "accepted": [
+                "Saya gak membelinya karena mahal",
+                "Saya nggak membelinya karena mahal",
+                "Saya ga membelinya karena mahal",
+                "Saya enggak membelinya karena mahal"
+              ],
+              "informal": [
+                "Saya gak membelinya karena mahal",
+                "Saya nggak membelinya karena mahal",
+                "Saya ga membelinya karena mahal",
+                "Saya enggak membelinya karena mahal"
+              ],
               "glosses": {
-                "She takes a coat because it is cold": "Dia memakai mantel karena dingin",
-                "Dia memakai mantel karena dingin": "She takes a coat because it is cold"
+                "I don't buy it because it is expensive": "Saya tidak membelinya karena mahal",
+                "Saya tidak membelinya karena mahal": "I don't buy it because it is expensive"
               }
             },
             {
@@ -14829,13 +15278,24 @@
               "id": "id-u24-l1-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Can you wait for me?",
-              "answer": "Bisakah kamu menungguku?",
+              "prompt": "I don't have much time",
+              "answer": "Saya tidak punya banyak waktu",
+              "accepted": [
+                "Saya gak punya banyak waktu",
+                "Saya nggak punya banyak waktu",
+                "Saya ga punya banyak waktu",
+                "Saya enggak punya banyak waktu"
+              ],
+              "informal": [
+                "Saya gak punya banyak waktu",
+                "Saya nggak punya banyak waktu",
+                "Saya ga punya banyak waktu",
+                "Saya enggak punya banyak waktu"
+              ],
               "glosses": {
-                "Can you wait for me?": "Bisakah kamu menungguku?",
-                "Bisakah kamu menungguku?": "Can you wait for me?"
-              },
-              "vocabId": "id-bisakah-kamu-menungguku"
+                "I don't have much time": "Saya tidak punya banyak waktu",
+                "Saya tidak punya banyak waktu": "I don't have much time"
+              }
             },
             {
               "id": "id-u24-l1-e6",
@@ -15262,11 +15722,17 @@
               "id": "id-u24-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I have to go, I am late",
-              "answer": "Saya harus pergi, saya terlambat",
+              "prompt": "Text me when you arrive",
+              "answer": "Kirim pesan kalau kamu sudah sampai",
+              "accepted": [
+                "Kirim pesan kalau kamu udah sampai"
+              ],
+              "informal": [
+                "Kirim pesan kalau kamu udah sampai"
+              ],
               "glosses": {
-                "I have to go, I am late": "Saya harus pergi, saya terlambat",
-                "Saya harus pergi, saya terlambat": "I have to go, I am late"
+                "Text me when you arrive": "Kirim pesan kalau kamu sudah sampai",
+                "Kirim pesan kalau kamu sudah sampai": "Text me when you arrive"
               }
             },
             {
@@ -15301,6 +15767,12 @@
                 "Saya harus pergi, saya terlambat",
                 "Hati-hati",
                 "Kirim pesan kalau kamu sudah sampai"
+              ],
+              "accepted": [
+                "Kirim pesan kalau kamu udah sampai"
+              ],
+              "informal": [
+                "Kirim pesan kalau kamu udah sampai"
               ],
               "glosses": {
                 "Di jalan saya membeli roti": "On the way I buy bread",
@@ -15435,12 +15907,28 @@
                 "lelah"
               ],
               "bank": [
-                "adik",
-                "Saya",
-                "pelajar",
-                "buku-buku",
+                "nggak",
+                "lelah",
                 "tidak",
-                "lelah"
+                "enggak",
+                "gak",
+                "Saya",
+                "ga",
+                "buku-buku",
+                "adik",
+                "pelajar"
+              ],
+              "accepted": [
+                "Saya gak lelah",
+                "Saya nggak lelah",
+                "Saya ga lelah",
+                "Saya enggak lelah"
+              ],
+              "informal": [
+                "Saya gak lelah",
+                "Saya nggak lelah",
+                "Saya ga lelah",
+                "Saya enggak lelah"
               ],
               "glosses": {
                 "Saya tidak lelah": "I am not tired",
@@ -15485,11 +15973,23 @@
               "id": "id-u25-l1-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I like the book",
-              "answer": "Saya suka buku itu",
+              "prompt": "I am not tired",
+              "answer": "Saya tidak lelah",
+              "accepted": [
+                "Saya gak lelah",
+                "Saya nggak lelah",
+                "Saya ga lelah",
+                "Saya enggak lelah"
+              ],
+              "informal": [
+                "Saya gak lelah",
+                "Saya nggak lelah",
+                "Saya ga lelah",
+                "Saya enggak lelah"
+              ],
               "glosses": {
-                "I like the book": "Saya suka buku itu",
-                "Saya suka buku itu": "I like the book"
+                "I am not tired": "Saya tidak lelah",
+                "Saya tidak lelah": "I am not tired"
               }
             },
             {
@@ -15499,13 +15999,13 @@
               "spoken": "Saya suka buku-buku itu",
               "answer": "I like the books",
               "choices": [
-                "My sister's house",
+                "There is a park",
                 "I like the books",
                 "I am a student",
                 "I am not a teacher"
               ],
               "glosses": {
-                "My sister's house": "Rumah adik perempuan saya",
+                "There is a park": "Ada taman",
                 "I like the books": "Saya suka buku-buku itu",
                 "I am a student": "Saya pelajar",
                 "I am not a teacher": "Saya bukan guru",
@@ -15520,15 +16020,15 @@
               "answer": "Rumah adik perempuan saya",
               "choices": [
                 "Saya bukan guru",
-                "Ada taman",
-                "Rumah adik perempuan saya",
-                "Saya pelajar"
+                "Saya tidak lelah",
+                "Saya mencuci tangan",
+                "Rumah adik perempuan saya"
               ],
               "glosses": {
                 "Saya bukan guru": "I am not a teacher",
-                "Ada taman": "There is a park",
-                "Rumah adik perempuan saya": "My sister's house",
-                "Saya pelajar": "I am a student"
+                "Saya tidak lelah": "I am not tired",
+                "Saya mencuci tangan": "I wash my hands",
+                "Rumah adik perempuan saya": "My sister's house"
               }
             },
             {
@@ -15543,12 +16043,12 @@
                 "tangan"
               ],
               "bank": [
+                "buku-buku",
+                "bukan",
                 "tangan",
-                "tidak",
                 "mencuci",
-                "pelajar",
-                "Saya",
-                "Rumah"
+                "suka",
+                "Saya"
               ],
               "glosses": {
                 "Saya mencuci tangan": "I wash my hands",
@@ -15575,15 +16075,15 @@
               "answer": "I am not a teacher",
               "choices": [
                 "I am not a teacher",
-                "I am not tired",
+                "I am a student",
                 "I wash my hands",
-                "I like the book"
+                "I like the books"
               ],
               "glosses": {
                 "I am not a teacher": "Saya bukan guru",
-                "I am not tired": "Saya tidak lelah",
+                "I am a student": "Saya pelajar",
                 "I wash my hands": "Saya mencuci tangan",
-                "I like the book": "Saya suka buku itu",
+                "I like the books": "Saya suka buku-buku itu",
                 "Saya bukan guru": "I am not a teacher"
               },
               "note": "Bukan negates a noun. Tidak negates a verb or an adjective."
@@ -15647,12 +16147,19 @@
                 "makan"
               ],
               "bank": [
+                "di",
+                "Saya",
                 "Silakan",
                 "sudah",
-                "Saya",
-                "di",
                 "Jangan",
+                "udah",
                 "makan"
+              ],
+              "accepted": [
+                "Saya udah makan"
+              ],
+              "informal": [
+                "Saya udah makan"
               ],
               "glosses": {
                 "Saya sudah makan": "I already ate",
@@ -15696,14 +16203,18 @@
               "id": "id-u25-l2-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Please sit down",
-              "answer": "Silakan duduk",
+              "prompt": "I already ate",
+              "answer": "Saya sudah makan",
+              "accepted": [
+                "Saya udah makan"
+              ],
+              "informal": [
+                "Saya udah makan"
+              ],
               "glosses": {
-                "Please sit down": "Silakan duduk",
-                "Silakan duduk": "Please sit down"
-              },
-              "note": "Silakan invites someone. Tolong asks for help.",
-              "vocabId": "id-silakan-duduk"
+                "I already ate": "Saya sudah makan",
+                "Saya sudah makan": "I already ate"
+              }
             },
             {
               "id": "id-u25-l2-e6",
@@ -15712,15 +16223,15 @@
               "spoken": "Jangan lakukan itu",
               "answer": "Don't do that",
               "choices": [
-                "Please sit down",
-                "I will eat later",
+                "the red house",
                 "Let's go",
+                "Please sit down",
                 "Don't do that"
               ],
               "glosses": {
-                "Please sit down": "Silakan duduk",
-                "I will eat later": "Nanti saya akan makan",
+                "the red house": "rumah merah",
                 "Let's go": "Ayo pergi",
+                "Please sit down": "Silakan duduk",
                 "Don't do that": "Jangan lakukan itu",
                 "Jangan lakukan itu": "Don't do that"
               },
@@ -15733,15 +16244,15 @@
               "prompt": "Let's go",
               "answer": "Ayo pergi",
               "choices": [
-                "Saya tinggal di Jakarta",
+                "Nanti saya akan makan",
                 "Silakan duduk",
-                "Jangan lakukan itu",
+                "Saya tinggal di Jakarta",
                 "Ayo pergi"
               ],
               "glosses": {
-                "Saya tinggal di Jakarta": "I live in Jakarta",
+                "Nanti saya akan makan": "I will eat later",
                 "Silakan duduk": "Please sit down",
-                "Jangan lakukan itu": "Don't do that",
+                "Saya tinggal di Jakarta": "I live in Jakarta",
                 "Ayo pergi": "Let's go"
               },
               "vocabId": "id-ayo-pergi"
@@ -15864,16 +16375,23 @@
                 "setahun"
               ],
               "bank": [
-                "pergi",
-                "sini",
-                "di",
-                "Saya",
-                "sudah",
                 "yang",
                 "setahun",
+                "di",
+                "Saya",
+                "udah",
+                "pergi",
+                "sudah",
+                "sini",
                 "selama",
                 "tinggal",
                 "mau"
+              ],
+              "accepted": [
+                "Saya udah tinggal di sini selama setahun"
+              ],
+              "informal": [
+                "Saya udah tinggal di sini selama setahun"
               ],
               "glosses": {
                 "Saya sudah tinggal di sini selama setahun": "I have lived here for a year",
@@ -15917,13 +16435,18 @@
               "id": "id-u25-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "We should leave",
-              "answer": "Sebaiknya kita pergi",
+              "prompt": "I have lived here for a year",
+              "answer": "Saya sudah tinggal di sini selama setahun",
+              "accepted": [
+                "Saya udah tinggal di sini selama setahun"
+              ],
+              "informal": [
+                "Saya udah tinggal di sini selama setahun"
+              ],
               "glosses": {
-                "We should leave": "Sebaiknya kita pergi",
-                "Sebaiknya kita pergi": "We should leave"
-              },
-              "vocabId": "id-sebaiknya-kita-pergi"
+                "I have lived here for a year": "Saya sudah tinggal di sini selama setahun",
+                "Saya sudah tinggal di sini selama setahun": "I have lived here for a year"
+              }
             },
             {
               "id": "id-u25-l3-e6",
@@ -15993,11 +16516,17 @@
               "id": "id-u25-l3-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I want to eat something light",
-              "answer": "Saya mau makan sesuatu yang ringan",
+              "prompt": "She has just arrived",
+              "answer": "Dia baru saja sampai",
+              "accepted": [
+                "Dia baru aja sampai"
+              ],
+              "informal": [
+                "Dia baru aja sampai"
+              ],
               "glosses": {
-                "I want to eat something light": "Saya mau makan sesuatu yang ringan",
-                "Saya mau makan sesuatu yang ringan": "I want to eat something light"
+                "She has just arrived": "Dia baru saja sampai",
+                "Dia baru saja sampai": "She has just arrived"
               }
             },
             {
@@ -16355,6 +16884,18 @@
               "instruction": "Type the Indonesian.",
               "prompt": "I don't eat meat, is that all right?",
               "answer": "Saya tidak makan daging, boleh?",
+              "accepted": [
+                "Saya gak makan daging, boleh?",
+                "Saya nggak makan daging, boleh?",
+                "Saya ga makan daging, boleh?",
+                "Saya enggak makan daging, boleh?"
+              ],
+              "informal": [
+                "Saya gak makan daging, boleh?",
+                "Saya nggak makan daging, boleh?",
+                "Saya ga makan daging, boleh?",
+                "Saya enggak makan daging, boleh?"
+              ],
               "glosses": {
                 "I don't eat meat, is that all right?": "Saya tidak makan daging, boleh?",
                 "Saya tidak makan daging, boleh?": "I don't eat meat, is that all right?"
@@ -16567,13 +17108,18 @@
               "id": "id-u26-l3-e5",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "Take care on the way",
-              "answer": "Hati-hati di jalan",
+              "prompt": "Text me when you get home",
+              "answer": "Kirim pesan kalau sudah sampai di rumah",
+              "accepted": [
+                "Kirim pesan kalau udah sampai di rumah"
+              ],
+              "informal": [
+                "Kirim pesan kalau udah sampai di rumah"
+              ],
               "glosses": {
-                "Take care on the way": "Hati-hati di jalan",
-                "Hati-hati di jalan": "Take care on the way"
-              },
-              "vocabId": "id-hati-hati-di-jalan"
+                "Text me when you get home": "Kirim pesan kalau sudah sampai di rumah",
+                "Kirim pesan kalau sudah sampai di rumah": "Text me when you get home"
+              }
             },
             {
               "id": "id-u26-l3-e6",
@@ -16631,16 +17177,29 @@
                 "semuanya"
               ],
               "bank": [
-                "untuk",
+                "semuanya",
+                "tinggal",
+                "kamu",
                 "akan",
-                "terima",
+                "trims",
                 "pesan",
                 "kasih",
-                "tinggal",
-                "semuanya",
-                "kamu",
+                "untuk",
+                "terima",
+                "makasi",
                 "Selamat",
-                "dan"
+                "dan",
+                "makasih"
+              ],
+              "accepted": [
+                "Selamat tinggal, dan makasih untuk semuanya",
+                "Selamat tinggal, dan makasi untuk semuanya",
+                "Selamat tinggal, dan trims untuk semuanya"
+              ],
+              "informal": [
+                "Selamat tinggal, dan makasih untuk semuanya",
+                "Selamat tinggal, dan makasi untuk semuanya",
+                "Selamat tinggal, dan trims untuk semuanya"
               ],
               "glosses": {
                 "Selamat tinggal, dan terima kasih untuk semuanya": "Goodbye, and thank you for everything",
@@ -16651,11 +17210,21 @@
               "id": "id-u26-l3-e9",
               "type": "type",
               "instruction": "Type the Indonesian.",
-              "prompt": "I have to go now",
-              "answer": "Saya harus pergi sekarang",
+              "prompt": "Goodbye, and thank you for everything",
+              "answer": "Selamat tinggal, dan terima kasih untuk semuanya",
+              "accepted": [
+                "Selamat tinggal, dan makasih untuk semuanya",
+                "Selamat tinggal, dan makasi untuk semuanya",
+                "Selamat tinggal, dan trims untuk semuanya"
+              ],
+              "informal": [
+                "Selamat tinggal, dan makasih untuk semuanya",
+                "Selamat tinggal, dan makasi untuk semuanya",
+                "Selamat tinggal, dan trims untuk semuanya"
+              ],
               "glosses": {
-                "I have to go now": "Saya harus pergi sekarang",
-                "Saya harus pergi sekarang": "I have to go now"
+                "Goodbye, and thank you for everything": "Selamat tinggal, dan terima kasih untuk semuanya",
+                "Selamat tinggal, dan terima kasih untuk semuanya": "Goodbye, and thank you for everything"
               }
             },
             {
@@ -16665,16 +17234,16 @@
               "spoken": "Senang bertemu kamu",
               "answer": "It was good to see you",
               "choices": [
-                "Say hello to your sister",
-                "Goodbye, and thank you for everything",
+                "I will write to you tomorrow",
+                "See you next week",
                 "It was good to see you",
-                "Take care on the way"
+                "Text me when you get home"
               ],
               "glosses": {
-                "Say hello to your sister": "Sampaikan salam untuk kakakmu",
-                "Goodbye, and thank you for everything": "Selamat tinggal, dan terima kasih untuk semuanya",
+                "I will write to you tomorrow": "Besok saya akan mengirim pesan",
+                "See you next week": "Sampai minggu depan",
                 "It was good to see you": "Senang bertemu kamu",
-                "Take care on the way": "Hati-hati di jalan",
+                "Text me when you get home": "Kirim pesan kalau sudah sampai di rumah",
                 "Senang bertemu kamu": "It was good to see you"
               }
             }
@@ -16724,6 +17293,12 @@
       "id": "id-sama-sama",
       "target": "Sama-sama",
       "en": "You're welcome",
+      "lessonId": "id-u1-l1"
+    },
+    {
+      "id": "id-tidak",
+      "target": "Tidak",
+      "en": "No",
       "lessonId": "id-u1-l1"
     },
     {
@@ -16784,12 +17359,6 @@
       "id": "id-dan-kamu",
       "target": "Dan kamu?",
       "en": "And you?",
-      "lessonId": "id-u1-l3"
-    },
-    {
-      "id": "id-senang-berkenalan",
-      "target": "Senang berkenalan",
-      "en": "Nice to meet you",
       "lessonId": "id-u1-l3"
     },
     {
@@ -16901,12 +17470,6 @@
       "lessonId": "id-u2-l3"
     },
     {
-      "id": "id-saya-tidak-tahu",
-      "target": "Saya tidak tahu",
-      "en": "I don't know",
-      "lessonId": "id-u2-l3"
-    },
-    {
       "id": "id-siapa",
       "target": "Siapa?",
       "en": "Who?",
@@ -16922,6 +17485,12 @@
       "id": "id-di-mana",
       "target": "Di mana?",
       "en": "Where?",
+      "lessonId": "id-u2-l3"
+    },
+    {
+      "id": "id-saya-tidak-tahu",
+      "target": "Saya tidak tahu",
+      "en": "I don't know",
       "lessonId": "id-u2-l3"
     },
     {
@@ -17477,12 +18046,6 @@
       "lessonId": "id-u7-l3"
     },
     {
-      "id": "id-sarapan",
-      "target": "sarapan",
-      "en": "breakfast",
-      "lessonId": "id-u7-l3"
-    },
-    {
       "id": "id-saya-sudah-sarapan",
       "target": "Saya sudah sarapan",
       "en": "I already had breakfast",
@@ -17591,12 +18154,6 @@
       "lessonId": "id-u8-l3"
     },
     {
-      "id": "id-panggil-dokter",
-      "target": "Panggil dokter",
-      "en": "Call a doctor",
-      "lessonId": "id-u8-l3"
-    },
-    {
       "id": "id-paspor-saya-hilang",
       "target": "Paspor saya hilang",
       "en": "My passport is lost",
@@ -17690,12 +18247,6 @@
       "id": "id-saya-suka-biru",
       "target": "Saya suka biru",
       "en": "I like blue",
-      "lessonId": "id-u9-l3"
-    },
-    {
-      "id": "id-itu-oranye",
-      "target": "Itu oranye",
-      "en": "It is orange",
       "lessonId": "id-u9-l3"
     },
     {
@@ -17813,12 +18364,6 @@
       "lessonId": "id-u10-l3"
     },
     {
-      "id": "id-saya-ambil-mantelnya",
-      "target": "Saya ambil mantelnya",
-      "en": "I will take the coat",
-      "lessonId": "id-u10-l3"
-    },
-    {
       "id": "id-berapa-harga-jaketnya",
       "target": "Berapa harga jaketnya?",
       "en": "How much is the jacket?",
@@ -17930,12 +18475,6 @@
       "id": "id-hujan-dan-dingin",
       "target": "Hujan dan dingin",
       "en": "It is raining and it is cold",
-      "lessonId": "id-u11-l3"
-    },
-    {
-      "id": "id-saya-suka-matahari",
-      "target": "Saya suka matahari",
-      "en": "I like the sun",
       "lessonId": "id-u11-l3"
     },
     {
@@ -18107,12 +18646,6 @@
       "lessonId": "id-u13-l2"
     },
     {
-      "id": "id-sakitnya-di-sini",
-      "target": "Sakitnya di sini",
-      "en": "It hurts here",
-      "lessonId": "id-u13-l2"
-    },
-    {
       "id": "id-buka-mulut",
       "target": "Buka mulut",
       "en": "Open your mouth",
@@ -18134,12 +18667,6 @@
       "id": "id-tolong-panggil-dokter",
       "target": "Tolong panggil dokter",
       "en": "Call a doctor, please",
-      "lessonId": "id-u13-l3"
-    },
-    {
-      "id": "id-kaki-saya-sakit",
-      "target": "Kaki saya sakit",
-      "en": "My foot hurts",
       "lessonId": "id-u13-l3"
     },
     {
@@ -18329,21 +18856,15 @@
       "lessonId": "id-u16-l2"
     },
     {
-      "id": "id-saya-jalan-jalan",
-      "target": "Saya jalan-jalan",
-      "en": "I go for a walk",
+      "id": "id-saya-tidak-berolahraga",
+      "target": "Saya tidak berolahraga",
+      "en": "I don't play sport",
       "lessonId": "id-u16-l2"
     },
     {
       "id": "id-dia-pandai-menyanyi",
       "target": "Dia pandai menyanyi",
       "en": "She sings well",
-      "lessonId": "id-u16-l2"
-    },
-    {
-      "id": "id-saya-tidak-berolahraga",
-      "target": "Saya tidak berolahraga",
-      "en": "I don't play sport",
       "lessonId": "id-u16-l2"
     },
     {
@@ -18545,12 +19066,6 @@
       "lessonId": "id-u18-l3"
     },
     {
-      "id": "id-saya-setuju",
-      "target": "Saya setuju",
-      "en": "I agree",
-      "lessonId": "id-u18-l3"
-    },
-    {
       "id": "id-saya-tidak-setuju",
       "target": "Saya tidak setuju",
       "en": "I don't agree",
@@ -18623,12 +19138,6 @@
       "lessonId": "id-u20-l1"
     },
     {
-      "id": "id-saya-sudah-bekerja",
-      "target": "Saya sudah bekerja",
-      "en": "I already worked",
-      "lessonId": "id-u20-l1"
-    },
-    {
       "id": "id-saya-sudah-tidur",
       "target": "Saya sudah tidur",
       "en": "I already slept",
@@ -18641,16 +19150,16 @@
       "lessonId": "id-u20-l1"
     },
     {
+      "id": "id-saya-sudah-minum",
+      "target": "Saya sudah minum",
+      "en": "I already drank",
+      "lessonId": "id-u20-l1"
+    },
+    {
       "id": "id-saya-tidak-pergi",
       "target": "Saya tidak pergi",
       "en": "I didn't go",
       "lessonId": "id-u20-l2"
-    },
-    {
-      "id": "id-kemarin-saya-lelah",
-      "target": "Kemarin saya lelah",
-      "en": "Yesterday I was tired",
-      "lessonId": "id-u20-l3"
     },
     {
       "id": "id-saya-membeli-roti",
@@ -18663,12 +19172,6 @@
       "target": "Kamu makan apa?",
       "en": "What did you eat?",
       "lessonId": "id-u20-l3"
-    },
-    {
-      "id": "id-saya-datang-terlambat",
-      "target": "Saya datang terlambat",
-      "en": "I arrived late",
-      "lessonId": "id-u21-l1"
     },
     {
       "id": "id-kami-ada-rapat",
@@ -18821,12 +19324,6 @@
       "lessonId": "id-u23-l3"
     },
     {
-      "id": "id-bisakah-kamu-menungguku",
-      "target": "Bisakah kamu menungguku?",
-      "en": "Can you wait for me?",
-      "lessonId": "id-u24-l1"
-    },
-    {
       "id": "id-jangan-lupa-bonnya",
       "target": "Jangan lupa bonnya",
       "en": "Don't forget the receipt",
@@ -18881,12 +19378,6 @@
       "lessonId": "id-u25-l2"
     },
     {
-      "id": "id-silakan-duduk",
-      "target": "Silakan duduk",
-      "en": "Please sit down",
-      "lessonId": "id-u25-l2"
-    },
-    {
       "id": "id-jangan-lakukan-itu",
       "target": "Jangan lakukan itu",
       "en": "Don't do that",
@@ -18897,12 +19388,6 @@
       "target": "Ayo pergi",
       "en": "Let's go",
       "lessonId": "id-u25-l2"
-    },
-    {
-      "id": "id-sebaiknya-kita-pergi",
-      "target": "Sebaiknya kita pergi",
-      "en": "We should leave",
-      "lessonId": "id-u25-l3"
     },
     {
       "id": "id-semoga-kamu-sehat",
@@ -18932,12 +19417,6 @@
       "id": "id-senang-bertemu-kamu",
       "target": "Senang bertemu kamu",
       "en": "It was good to see you",
-      "lessonId": "id-u26-l3"
-    },
-    {
-      "id": "id-hati-hati-di-jalan",
-      "target": "Hati-hati di jalan",
-      "en": "Take care on the way",
       "lessonId": "id-u26-l3"
     },
     {

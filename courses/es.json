@@ -116,6 +116,14 @@
               "instruction": "Type the Spanish. Accents are optional.",
               "prompt": "Please",
               "answer": "Por favor",
+              "accepted": [
+                "porfa",
+                "porfis"
+              ],
+              "informal": [
+                "porfa",
+                "porfis"
+              ],
               "glosses": {
                 "Please": "Por favor",
                 "Por favor": "Please"
@@ -1122,14 +1130,24 @@
                 "favor"
               ],
               "bank": [
-                "Otra",
                 "Quién",
+                "Otra",
+                "Habla",
+                "porfa",
                 "vez",
-                "más",
                 "favor",
                 "por",
-                "Habla",
-                "despacio"
+                "más",
+                "despacio",
+                "porfis"
+              ],
+              "accepted": [
+                "Habla más despacio, porfa",
+                "Habla más despacio, porfis"
+              ],
+              "informal": [
+                "Habla más despacio, porfa",
+                "Habla más despacio, porfis"
               ],
               "glosses": {
                 "Habla más despacio, por favor": "Please speak more slowly",
@@ -1173,13 +1191,20 @@
               "id": "es-u2-l3-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "I don't know",
-              "answer": "No lo sé",
+              "prompt": "Please speak more slowly",
+              "answer": "Habla más despacio, por favor",
+              "accepted": [
+                "Habla más despacio, porfa",
+                "Habla más despacio, porfis"
+              ],
+              "informal": [
+                "Habla más despacio, porfa",
+                "Habla más despacio, porfis"
+              ],
               "glosses": {
-                "I don't know": "No lo sé",
-                "No lo sé": "I don't know"
-              },
-              "vocabId": "es-no-lo-se"
+                "Please speak more slowly": "Habla más despacio, por favor",
+                "Habla más despacio, por favor": "Please speak more slowly"
+              }
             },
             {
               "id": "es-u2-l3-e6",
@@ -1188,15 +1213,15 @@
               "spoken": "¿Quién?",
               "answer": "Who?",
               "choices": [
-                "I don't know",
                 "I don't understand",
                 "Who?",
+                "What?",
                 "Again, please"
               ],
               "glosses": {
-                "I don't know": "No lo sé",
                 "I don't understand": "No entiendo",
                 "Who?": "¿Quién?",
+                "What?": "¿Qué?",
                 "Again, please": "Otra vez, por favor",
                 "¿Quién?": "Who?"
               },
@@ -1209,16 +1234,22 @@
               "prompt": "What?",
               "answer": "¿Qué?",
               "choices": [
-                "Otra vez, por favor",
-                "¿Qué?",
                 "Habla más despacio, por favor",
-                "¿Dónde?"
+                "Otra vez, por favor",
+                "No entiendo",
+                "¿Qué?"
+              ],
+              "accepted": [
+                "q"
+              ],
+              "informal": [
+                "q"
               ],
               "glosses": {
-                "Otra vez, por favor": "Again, please",
-                "¿Qué?": "What?",
                 "Habla más despacio, por favor": "Please speak more slowly",
-                "¿Dónde?": "Where?"
+                "Otra vez, por favor": "Again, please",
+                "No entiendo": "I don't understand",
+                "¿Qué?": "What?"
               },
               "vocabId": "es-que"
             },
@@ -1232,10 +1263,10 @@
                 "Dónde"
               ],
               "bank": [
-                "de",
                 "Dónde",
-                "favor",
-                "Qué"
+                "No",
+                "un",
+                "sé"
               ],
               "glosses": {
                 "¿Dónde?": "Where?",
@@ -1247,31 +1278,36 @@
               "id": "es-u2-l3-e9",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "I speak a little Spanish",
-              "answer": "Hablo un poco de español",
+              "prompt": "Again, please",
+              "answer": "Otra vez, por favor",
+              "accepted": [
+                "Otra vez, porfa",
+                "Otra vez, porfis"
+              ],
+              "informal": [
+                "Otra vez, porfa",
+                "Otra vez, porfis"
+              ],
               "glosses": {
-                "I speak a little Spanish": "Hablo un poco de español",
-                "Hablo un poco de español": "I speak a little Spanish"
+                "Again, please": "Otra vez, por favor",
+                "Otra vez, por favor": "Again, please"
               }
             },
             {
               "id": "es-u2-l3-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "No entiendo",
-              "answer": "I don't understand",
-              "choices": [
-                "Who?",
-                "I don't know",
-                "I speak a little Spanish",
-                "I don't understand"
+              "type": "type",
+              "instruction": "Type the Spanish. Accents are optional.",
+              "prompt": "What?",
+              "answer": "¿Qué?",
+              "accepted": [
+                "q"
+              ],
+              "informal": [
+                "q"
               ],
               "glosses": {
-                "Who?": "¿Quién?",
-                "I don't know": "No lo sé",
-                "I speak a little Spanish": "Hablo un poco de español",
-                "I don't understand": "No entiendo",
-                "No entiendo": "I don't understand"
+                "What?": "¿Qué?",
+                "¿Qué?": "What?"
               }
             }
           ]
@@ -2341,6 +2377,14 @@
                 "Más pan, por favor",
                 "Un café, por favor"
               ],
+              "accepted": [
+                "Un café, porfa",
+                "Un café, porfis"
+              ],
+              "informal": [
+                "Un café, porfa",
+                "Un café, porfis"
+              ],
               "glosses": {
                 "La cuenta, por favor": "The bill, please",
                 "Sin frutos secos, por favor": "No nuts, please",
@@ -2379,12 +2423,22 @@
                 "favor"
               ],
               "bank": [
+                "favor",
+                "porfis",
+                "porfa",
                 "por",
                 "Más",
-                "No",
                 "muy",
                 "Agua",
-                "favor"
+                "No"
+              ],
+              "accepted": [
+                "Agua, porfa",
+                "Agua, porfis"
+              ],
+              "informal": [
+                "Agua, porfa",
+                "Agua, porfis"
               ],
               "glosses": {
                 "Agua, por favor": "Water, please",
@@ -2429,11 +2483,19 @@
               "id": "es-u4-l3-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "No nuts, please",
-              "answer": "Sin frutos secos, por favor",
+              "prompt": "A coffee, please",
+              "answer": "Un café, por favor",
+              "accepted": [
+                "Un café, porfa",
+                "Un café, porfis"
+              ],
+              "informal": [
+                "Un café, porfa",
+                "Un café, porfis"
+              ],
               "glosses": {
-                "No nuts, please": "Sin frutos secos, por favor",
-                "Sin frutos secos, por favor": "No nuts, please"
+                "A coffee, please": "Un café, por favor",
+                "Un café, por favor": "A coffee, please"
               }
             },
             {
@@ -2443,16 +2505,16 @@
               "spoken": "No como carne",
               "answer": "I don't eat meat",
               "choices": [
-                "I don't eat meat",
                 "More bread, please",
-                "No nuts, please",
-                "The bill, please"
+                "The bill, please",
+                "I don't eat meat",
+                "It is too salty"
               ],
               "glosses": {
-                "I don't eat meat": "No como carne",
                 "More bread, please": "Más pan, por favor",
-                "No nuts, please": "Sin frutos secos, por favor",
                 "The bill, please": "La cuenta, por favor",
+                "I don't eat meat": "No como carne",
+                "It is too salty": "Está muy salado",
                 "No como carne": "I don't eat meat"
               },
               "vocabId": "es-no-como-carne"
@@ -2464,13 +2526,21 @@
               "prompt": "More bread, please",
               "answer": "Más pan, por favor",
               "choices": [
-                "No como carne",
+                "Un café, por favor",
                 "¡Qué rico!",
                 "Más pan, por favor",
                 "Sin frutos secos, por favor"
               ],
+              "accepted": [
+                "Más pan, porfa",
+                "Más pan, porfis"
+              ],
+              "informal": [
+                "Más pan, porfa",
+                "Más pan, porfis"
+              ],
               "glosses": {
-                "No como carne": "I don't eat meat",
+                "Un café, por favor": "A coffee, please",
                 "¡Qué rico!": "It is delicious",
                 "Más pan, por favor": "More bread, please",
                 "Sin frutos secos, por favor": "No nuts, please"
@@ -2505,31 +2575,38 @@
               "id": "es-u4-l3-e9",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "A coffee, please",
-              "answer": "Un café, por favor",
+              "prompt": "Water, please",
+              "answer": "Agua, por favor",
+              "accepted": [
+                "Agua, porfa",
+                "Agua, porfis"
+              ],
+              "informal": [
+                "Agua, porfa",
+                "Agua, porfis"
+              ],
               "glosses": {
-                "A coffee, please": "Un café, por favor",
-                "Un café, por favor": "A coffee, please"
+                "Water, please": "Agua, por favor",
+                "Agua, por favor": "Water, please"
               }
             },
             {
               "id": "es-u4-l3-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "La cuenta, por favor",
-              "answer": "The bill, please",
-              "choices": [
-                "More bread, please",
-                "The bill, please",
-                "Water, please",
-                "No nuts, please"
+              "type": "type",
+              "instruction": "Type the Spanish. Accents are optional.",
+              "prompt": "More bread, please",
+              "answer": "Más pan, por favor",
+              "accepted": [
+                "Más pan, porfa",
+                "Más pan, porfis"
+              ],
+              "informal": [
+                "Más pan, porfa",
+                "Más pan, porfis"
               ],
               "glosses": {
                 "More bread, please": "Más pan, por favor",
-                "The bill, please": "La cuenta, por favor",
-                "Water, please": "Agua, por favor",
-                "No nuts, please": "Sin frutos secos, por favor",
-                "La cuenta, por favor": "The bill, please"
+                "Más pan, por favor": "More bread, please"
               }
             }
           ]
@@ -4652,6 +4729,14 @@
                 "barato",
                 "¿Dónde está el aeropuerto?"
               ],
+              "accepted": [
+                "Un billete, porfa",
+                "Un billete, porfis"
+              ],
+              "informal": [
+                "Un billete, porfa",
+                "Un billete, porfis"
+              ],
               "glosses": {
                 "¿Cuánto cuesta?": "How much is it?",
                 "Un billete, por favor": "One ticket, please",
@@ -4740,13 +4825,20 @@
               "id": "es-u8-l2-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "It is too expensive",
-              "answer": "Es demasiado caro",
+              "prompt": "One ticket, please",
+              "answer": "Un billete, por favor",
+              "accepted": [
+                "Un billete, porfa",
+                "Un billete, porfis"
+              ],
+              "informal": [
+                "Un billete, porfa",
+                "Un billete, porfis"
+              ],
               "glosses": {
-                "It is too expensive": "Es demasiado caro",
-                "Es demasiado caro": "It is too expensive"
-              },
-              "vocabId": "es-es-demasiado-caro"
+                "One ticket, please": "Un billete, por favor",
+                "Un billete, por favor": "One ticket, please"
+              }
             },
             {
               "id": "es-u8-l2-e6",
@@ -4816,6 +4908,14 @@
               "instruction": "Type the Spanish. Accents are optional.",
               "prompt": "One ticket, please",
               "answer": "Un billete, por favor",
+              "accepted": [
+                "Un billete, porfa",
+                "Un billete, porfis"
+              ],
+              "informal": [
+                "Un billete, porfa",
+                "Un billete, porfis"
+              ],
               "glosses": {
                 "One ticket, please": "Un billete, por favor",
                 "Un billete, por favor": "One ticket, please"
@@ -8101,12 +8201,22 @@
                 "Llama",
                 "un",
                 "a",
-                "Gracias",
                 "doctor",
-                "médico",
                 "favor",
+                "Gracias",
+                "médico",
+                "porfis",
                 "por",
+                "porfa",
                 "ayudarme"
+              ],
+              "accepted": [
+                "Llama a un médico, porfa",
+                "Llama a un médico, porfis"
+              ],
+              "informal": [
+                "Llama a un médico, porfa",
+                "Llama a un médico, porfis"
               ],
               "glosses": {
                 "Llama a un médico, por favor": "Call a doctor, please",
@@ -8151,11 +8261,19 @@
               "id": "es-u13-l3-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "My foot hurts",
-              "answer": "Me duele el pie",
+              "prompt": "Call a doctor, please",
+              "answer": "Llama a un médico, por favor",
+              "accepted": [
+                "Llama a un médico, porfa",
+                "Llama a un médico, porfis"
+              ],
+              "informal": [
+                "Llama a un médico, porfa",
+                "Llama a un médico, porfis"
+              ],
               "glosses": {
-                "My foot hurts": "Me duele el pie",
-                "Me duele el pie": "My foot hurts"
+                "Call a doctor, please": "Llama a un médico, por favor",
+                "Llama a un médico, por favor": "Call a doctor, please"
               }
             },
             {
@@ -9007,13 +9125,18 @@
               "id": "es-u15-l1-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "office",
-              "answer": "oficina",
+              "prompt": "teacher",
+              "answer": "profesor",
+              "accepted": [
+                "profe"
+              ],
+              "informal": [
+                "profe"
+              ],
               "glosses": {
-                "office": "oficina",
-                "oficina": "office"
-              },
-              "vocabId": "es-oficina"
+                "teacher": "profesor",
+                "profesor": "teacher"
+              }
             },
             {
               "id": "es-u15-l1-e6",
@@ -9387,7 +9510,14 @@
                 "profesora",
                 "Ella",
                 "Él",
+                "profe",
                 "noche"
+              ],
+              "accepted": [
+                "Ella es profe"
+              ],
+              "informal": [
+                "Ella es profe"
               ],
               "glosses": {
                 "Ella es profesora": "She is a teacher",
@@ -9432,11 +9562,17 @@
               "id": "es-u15-l3-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "We have class on Monday",
-              "answer": "Tenemos clase el lunes",
+              "prompt": "She is a teacher",
+              "answer": "Ella es profesora",
+              "accepted": [
+                "Ella es profe"
+              ],
+              "informal": [
+                "Ella es profe"
+              ],
               "glosses": {
-                "We have class on Monday": "Tenemos clase el lunes",
-                "Tenemos clase el lunes": "We have class on Monday"
+                "She is a teacher": "Ella es profesora",
+                "Ella es profesora": "She is a teacher"
               }
             },
             {
@@ -9648,13 +9784,18 @@
               "id": "es-u16-l1-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "game",
-              "answer": "juego",
+              "prompt": "film",
+              "answer": "película",
+              "accepted": [
+                "peli"
+              ],
+              "informal": [
+                "peli"
+              ],
               "glosses": {
-                "game": "juego",
-                "juego": "game"
-              },
-              "vocabId": "es-juego"
+                "film": "película",
+                "película": "film"
+              }
             },
             {
               "id": "es-u16-l1-e6",
@@ -9709,12 +9850,19 @@
                 "semana"
               ],
               "bank": [
-                "música",
+                "finde",
                 "semana",
                 "fin",
+                "música",
                 "librería",
                 "película",
                 "de"
+              ],
+              "accepted": [
+                "finde"
+              ],
+              "informal": [
+                "finde"
               ],
               "glosses": {
                 "fin de semana": "weekend",
@@ -9726,11 +9874,17 @@
               "id": "es-u16-l1-e9",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "music",
-              "answer": "música",
+              "prompt": "weekend",
+              "answer": "fin de semana",
+              "accepted": [
+                "finde"
+              ],
+              "informal": [
+                "finde"
+              ],
               "glosses": {
-                "music": "música",
-                "música": "music"
+                "weekend": "fin de semana",
+                "fin de semana": "weekend"
               }
             },
             {
@@ -9862,13 +10016,19 @@
               "id": "es-u16-l2-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "I go for a walk",
-              "answer": "Doy un paseo",
+              "prompt": "We watch a film",
+              "answer": "Vemos una película",
+              "accepted": [
+                "Vemos una peli"
+              ],
+              "informal": [
+                "Vemos una peli"
+              ],
               "glosses": {
-                "I go for a walk": "Doy un paseo",
-                "Doy un paseo": "I go for a walk"
+                "We watch a film": "Vemos una película",
+                "Vemos una película": "We watch a film"
               },
-              "vocabId": "es-doy-un-paseo"
+              "vocabId": "es-vemos-una-pelicula"
             },
             {
               "id": "es-u16-l2-e6",
@@ -10082,6 +10242,12 @@
               "instruction": "Type the Spanish. Accents are optional.",
               "prompt": "I am free this weekend",
               "answer": "Este fin de semana estoy libre",
+              "accepted": [
+                "Este finde estoy libre"
+              ],
+              "informal": [
+                "Este finde estoy libre"
+              ],
               "glosses": {
                 "I am free this weekend": "Este fin de semana estoy libre",
                 "Este fin de semana estoy libre": "I am free this weekend"
@@ -10935,13 +11101,19 @@
               "id": "es-u18-l1-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "a long day",
-              "answer": "un día largo",
+              "prompt": "a short film",
+              "answer": "una película corta",
+              "accepted": [
+                "una peli corta"
+              ],
+              "informal": [
+                "una peli corta"
+              ],
               "glosses": {
-                "a long day": "un día largo",
-                "un día largo": "a long day"
+                "a short film": "una película corta",
+                "una película corta": "a short film"
               },
-              "vocabId": "es-un-dia-largo"
+              "vocabId": "es-una-pelicula-corta"
             },
             {
               "id": "es-u18-l1-e6",
@@ -10961,8 +11133,7 @@
                 "The dog is small and black": "El perro es pequeño y negro",
                 "a new book": "un libro nuevo",
                 "una película corta": "a short film"
-              },
-              "vocabId": "es-una-pelicula-corta"
+              }
             },
             {
               "id": "es-u18-l1-e7",
@@ -11156,6 +11327,12 @@
               "instruction": "Type the Spanish. Accents are optional.",
               "prompt": "The teacher is patient",
               "answer": "La profesora es paciente",
+              "accepted": [
+                "La profe es paciente"
+              ],
+              "informal": [
+                "La profe es paciente"
+              ],
               "glosses": {
                 "The teacher is patient": "La profesora es paciente",
                 "La profesora es paciente": "The teacher is patient"
@@ -11320,13 +11497,20 @@
                 "aburrida"
               ],
               "bank": [
-                "mi",
-                "aburrida",
                 "No",
+                "aburrida",
                 "Estoy",
+                "Esta",
+                "mi",
                 "es",
-                "película",
-                "Esta"
+                "peli",
+                "película"
+              ],
+              "accepted": [
+                "Esta peli es aburrida"
+              ],
+              "informal": [
+                "Esta peli es aburrida"
               ],
               "glosses": {
                 "Esta película es aburrida": "This film is boring",
@@ -11370,13 +11554,18 @@
               "id": "es-u18-l3-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "I agree",
-              "answer": "Estoy de acuerdo",
+              "prompt": "This film is boring",
+              "answer": "Esta película es aburrida",
+              "accepted": [
+                "Esta peli es aburrida"
+              ],
+              "informal": [
+                "Esta peli es aburrida"
+              ],
               "glosses": {
-                "I agree": "Estoy de acuerdo",
-                "Estoy de acuerdo": "I agree"
-              },
-              "vocabId": "es-estoy-de-acuerdo"
+                "This film is boring": "Esta película es aburrida",
+                "Esta película es aburrida": "This film is boring"
+              }
             },
             {
               "id": "es-u18-l3-e6",
@@ -11592,6 +11781,12 @@
               "instruction": "Type the Spanish. Accents are optional.",
               "prompt": "They are watching a film",
               "answer": "Están viendo una película",
+              "accepted": [
+                "Están viendo una peli"
+              ],
+              "informal": [
+                "Están viendo una peli"
+              ],
               "glosses": {
                 "They are watching a film": "Están viendo una película",
                 "Están viendo una película": "They are watching a film"
@@ -13260,13 +13455,20 @@
                 "buena"
               ],
               "bank": [
-                "era",
-                "buena",
                 "tranquila",
-                "La",
                 "tarde",
+                "peli",
+                "buena",
+                "La",
+                "No",
                 "película",
-                "No"
+                "era"
+              ],
+              "accepted": [
+                "La peli era buena"
+              ],
+              "informal": [
+                "La peli era buena"
               ],
               "glosses": {
                 "La película era buena": "The film was good",
@@ -13310,13 +13512,18 @@
               "id": "es-u21-l3-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "I didn't sleep well",
-              "answer": "No dormí bien",
+              "prompt": "I watched a film",
+              "answer": "Vi una película",
+              "accepted": [
+                "Vi una peli"
+              ],
+              "informal": [
+                "Vi una peli"
+              ],
               "glosses": {
-                "I didn't sleep well": "No dormí bien",
-                "No dormí bien": "I didn't sleep well"
-              },
-              "vocabId": "es-no-dormi-bien"
+                "I watched a film": "Vi una película",
+                "Vi una película": "I watched a film"
+              }
             },
             {
               "id": "es-u21-l3-e6",
@@ -13387,11 +13594,17 @@
               "id": "es-u21-l3-e9",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "Last night I stayed home",
-              "answer": "Anoche me quedé en casa",
+              "prompt": "The film was good",
+              "answer": "La película era buena",
+              "accepted": [
+                "La peli era buena"
+              ],
+              "informal": [
+                "La peli era buena"
+              ],
               "glosses": {
-                "Last night I stayed home": "Anoche me quedé en casa",
-                "Anoche me quedé en casa": "Last night I stayed home"
+                "The film was good": "La película era buena",
+                "La película era buena": "The film was good"
               }
             },
             {
@@ -13950,6 +14163,12 @@
               "instruction": "Type the Spanish. Accents are optional.",
               "prompt": "We will see a film",
               "answer": "Veremos una película",
+              "accepted": [
+                "Veremos una peli"
+              ],
+              "informal": [
+                "Veremos una peli"
+              ],
               "glosses": {
                 "We will see a film": "Veremos una película",
                 "Veremos una película": "We will see a film"
@@ -14079,6 +14298,16 @@
                 "¿Por qué está cerrada la tienda?",
                 "¿Por qué estás cansado?"
               ],
+              "accepted": [
+                "xq",
+                "pq",
+                "porq"
+              ],
+              "informal": [
+                "xq",
+                "pq",
+                "porq"
+              ],
               "glosses": {
                 "por qué": "why",
                 "Porque trabajé mucho": "Because I worked a lot",
@@ -14120,13 +14349,26 @@
                 "cansado"
               ],
               "bank": [
+                "domingo",
+                "xq",
+                "a",
                 "Por",
+                "porq",
+                "qué",
+                "pq",
                 "cansado",
                 "mucho",
-                "a",
-                "domingo",
-                "estás",
-                "qué"
+                "estás"
+              ],
+              "accepted": [
+                "¿xq estás cansado?",
+                "¿pq estás cansado?",
+                "¿porq estás cansado?"
+              ],
+              "informal": [
+                "¿xq estás cansado?",
+                "¿pq estás cansado?",
+                "¿porq estás cansado?"
               ],
               "glosses": {
                 "¿Por qué estás cansado?": "Why are you tired?",
@@ -14170,11 +14412,21 @@
               "id": "es-u23-l1-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "Why is the shop closed?",
-              "answer": "¿Por qué está cerrada la tienda?",
+              "prompt": "why",
+              "answer": "por qué",
+              "accepted": [
+                "xq",
+                "pq",
+                "porq"
+              ],
+              "informal": [
+                "xq",
+                "pq",
+                "porq"
+              ],
               "glosses": {
-                "Why is the shop closed?": "¿Por qué está cerrada la tienda?",
-                "¿Por qué está cerrada la tienda?": "Why is the shop closed?"
+                "why": "por qué",
+                "por qué": "why"
               }
             },
             {
@@ -14184,16 +14436,16 @@
               "spoken": "Porque es domingo",
               "answer": "Because it is Sunday",
               "choices": [
-                "Because it is Sunday",
-                "Because I worked a lot",
                 "why",
-                "Why is the shop closed?"
+                "Because I worked a lot",
+                "Because it is Sunday",
+                "Why are you happy?"
               ],
               "glosses": {
-                "Because it is Sunday": "Porque es domingo",
-                "Because I worked a lot": "Porque trabajé mucho",
                 "why": "por qué",
-                "Why is the shop closed?": "¿Por qué está cerrada la tienda?",
+                "Because I worked a lot": "Porque trabajé mucho",
+                "Because it is Sunday": "Porque es domingo",
+                "Why are you happy?": "¿Por qué estás feliz?",
                 "Porque es domingo": "Because it is Sunday"
               },
               "vocabId": "es-porque-es-domingo"
@@ -14205,16 +14457,26 @@
               "prompt": "Why are you happy?",
               "answer": "¿Por qué estás feliz?",
               "choices": [
-                "¿Por qué está cerrada la tienda?",
-                "¿Por qué estás feliz?",
                 "¿Por qué estás cansado?",
-                "por qué"
+                "¿Por qué está cerrada la tienda?",
+                "Porque trabajé mucho",
+                "¿Por qué estás feliz?"
+              ],
+              "accepted": [
+                "¿xq estás feliz?",
+                "¿pq estás feliz?",
+                "¿porq estás feliz?"
+              ],
+              "informal": [
+                "¿xq estás feliz?",
+                "¿pq estás feliz?",
+                "¿porq estás feliz?"
               ],
               "glosses": {
-                "¿Por qué está cerrada la tienda?": "Why is the shop closed?",
-                "¿Por qué estás feliz?": "Why are you happy?",
                 "¿Por qué estás cansado?": "Why are you tired?",
-                "por qué": "why"
+                "¿Por qué está cerrada la tienda?": "Why is the shop closed?",
+                "Porque trabajé mucho": "Because I worked a lot",
+                "¿Por qué estás feliz?": "Why are you happy?"
               }
             },
             {
@@ -14231,14 +14493,27 @@
                 "familia"
               ],
               "bank": [
+                "qué",
+                "porq",
                 "Porque",
-                "cansado",
-                "estás",
+                "a",
+                "es",
                 "vi",
-                "mucho",
                 "familia",
-                "mi",
-                "a"
+                "xq",
+                "mucho",
+                "pq",
+                "mi"
+              ],
+              "accepted": [
+                "xq vi a mi familia",
+                "pq vi a mi familia",
+                "porq vi a mi familia"
+              ],
+              "informal": [
+                "xq vi a mi familia",
+                "pq vi a mi familia",
+                "porq vi a mi familia"
               ],
               "glosses": {
                 "Porque vi a mi familia": "Because I saw my family",
@@ -14249,31 +14524,42 @@
               "id": "es-u23-l1-e9",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "why",
-              "answer": "por qué",
+              "prompt": "Why is the shop closed?",
+              "answer": "¿Por qué está cerrada la tienda?",
+              "accepted": [
+                "¿xq está cerrada la tienda?",
+                "¿pq está cerrada la tienda?",
+                "¿porq está cerrada la tienda?"
+              ],
+              "informal": [
+                "¿xq está cerrada la tienda?",
+                "¿pq está cerrada la tienda?",
+                "¿porq está cerrada la tienda?"
+              ],
               "glosses": {
-                "why": "por qué",
-                "por qué": "why"
+                "Why is the shop closed?": "¿Por qué está cerrada la tienda?",
+                "¿Por qué está cerrada la tienda?": "Why is the shop closed?"
               }
             },
             {
               "id": "es-u23-l1-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "porque",
-              "answer": "because",
-              "choices": [
-                "why",
-                "because",
-                "Because I saw my family",
-                "Because I worked a lot"
+              "type": "type",
+              "instruction": "Type the Spanish. Accents are optional.",
+              "prompt": "Because I saw my family",
+              "answer": "Porque vi a mi familia",
+              "accepted": [
+                "xq vi a mi familia",
+                "pq vi a mi familia",
+                "porq vi a mi familia"
+              ],
+              "informal": [
+                "xq vi a mi familia",
+                "pq vi a mi familia",
+                "porq vi a mi familia"
               ],
               "glosses": {
-                "why": "por qué",
-                "because": "porque",
                 "Because I saw my family": "Porque vi a mi familia",
-                "Because I worked a lot": "Porque trabajé mucho",
-                "porque": "because"
+                "Porque vi a mi familia": "Because I saw my family"
               }
             }
           ]
@@ -14294,6 +14580,16 @@
                 "Me quedo en casa porque llueve",
                 "Estudio porque me gusta el español",
                 "Ella lleva abrigo porque hace frío"
+              ],
+              "accepted": [
+                "Me quedo en casa xq llueve",
+                "Me quedo en casa pq llueve",
+                "Me quedo en casa porq llueve"
+              ],
+              "informal": [
+                "Me quedo en casa xq llueve",
+                "Me quedo en casa pq llueve",
+                "Me quedo en casa porq llueve"
               ],
               "glosses": {
                 "Él descansa porque está enfermo": "He rests because he is ill",
@@ -14336,15 +14632,28 @@
                 "español"
               ],
               "bank": [
-                "Estudio",
-                "español",
-                "está",
-                "casa",
-                "sed",
                 "porque",
+                "porq",
+                "Estudio",
+                "casa",
+                "está",
+                "pq",
+                "español",
                 "gusta",
+                "sed",
                 "me",
+                "xq",
                 "el"
+              ],
+              "accepted": [
+                "Estudio xq me gusta el español",
+                "Estudio pq me gusta el español",
+                "Estudio porq me gusta el español"
+              ],
+              "informal": [
+                "Estudio xq me gusta el español",
+                "Estudio pq me gusta el español",
+                "Estudio porq me gusta el español"
               ],
               "glosses": {
                 "Estudio porque me gusta el español": "I study because I like Spanish",
@@ -14388,11 +14697,21 @@
               "id": "es-u23-l2-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "She takes a coat because it is cold",
-              "answer": "Ella lleva abrigo porque hace frío",
+              "prompt": "I stay home because it is raining",
+              "answer": "Me quedo en casa porque llueve",
+              "accepted": [
+                "Me quedo en casa xq llueve",
+                "Me quedo en casa pq llueve",
+                "Me quedo en casa porq llueve"
+              ],
+              "informal": [
+                "Me quedo en casa xq llueve",
+                "Me quedo en casa pq llueve",
+                "Me quedo en casa porq llueve"
+              ],
               "glosses": {
-                "She takes a coat because it is cold": "Ella lleva abrigo porque hace frío",
-                "Ella lleva abrigo porque hace frío": "She takes a coat because it is cold"
+                "I stay home because it is raining": "Me quedo en casa porque llueve",
+                "Me quedo en casa porque llueve": "I stay home because it is raining"
               }
             },
             {
@@ -14403,15 +14722,15 @@
               "answer": "I don't buy it because it is expensive",
               "choices": [
                 "I don't buy it because it is expensive",
-                "We eat early because we are hungry",
                 "I call because I need help",
-                "She takes a coat because it is cold"
+                "He rests because he is ill",
+                "We eat early because we are hungry"
               ],
               "glosses": {
                 "I don't buy it because it is expensive": "No lo compro porque es caro",
-                "We eat early because we are hungry": "Comemos pronto porque tenemos hambre",
                 "I call because I need help": "Llamo porque necesito ayuda",
-                "She takes a coat because it is cold": "Ella lleva abrigo porque hace frío",
+                "He rests because he is ill": "Él descansa porque está enfermo",
+                "We eat early because we are hungry": "Comemos pronto porque tenemos hambre",
                 "No lo compro porque es caro": "I don't buy it because it is expensive"
               }
             },
@@ -14422,16 +14741,26 @@
               "prompt": "He rests because he is ill",
               "answer": "Él descansa porque está enfermo",
               "choices": [
-                "Él descansa porque está enfermo",
-                "Bebo agua porque tengo sed",
-                "No lo compro porque es caro",
-                "Llamo porque necesito ayuda"
+                "Estudio porque me gusta el español",
+                "Ella lleva abrigo porque hace frío",
+                "Comemos pronto porque tenemos hambre",
+                "Él descansa porque está enfermo"
+              ],
+              "accepted": [
+                "Él descansa xq está enfermo",
+                "Él descansa pq está enfermo",
+                "Él descansa porq está enfermo"
+              ],
+              "informal": [
+                "Él descansa xq está enfermo",
+                "Él descansa pq está enfermo",
+                "Él descansa porq está enfermo"
               ],
               "glosses": {
-                "Él descansa porque está enfermo": "He rests because he is ill",
-                "Bebo agua porque tengo sed": "I drink water because I am thirsty",
-                "No lo compro porque es caro": "I don't buy it because it is expensive",
-                "Llamo porque necesito ayuda": "I call because I need help"
+                "Estudio porque me gusta el español": "I study because I like Spanish",
+                "Ella lleva abrigo porque hace frío": "She takes a coat because it is cold",
+                "Comemos pronto porque tenemos hambre": "We eat early because we are hungry",
+                "Él descansa porque está enfermo": "He rests because he is ill"
               }
             },
             {
@@ -14447,13 +14776,26 @@
                 "ayuda"
               ],
               "bank": [
-                "enfermo",
                 "necesito",
-                "lleva",
-                "Llamo",
-                "caro",
                 "porque",
+                "llueve",
+                "enfermo",
+                "porq",
+                "Llamo",
+                "hambre",
+                "xq",
+                "pq",
                 "ayuda"
+              ],
+              "accepted": [
+                "Llamo xq necesito ayuda",
+                "Llamo pq necesito ayuda",
+                "Llamo porq necesito ayuda"
+              ],
+              "informal": [
+                "Llamo xq necesito ayuda",
+                "Llamo pq necesito ayuda",
+                "Llamo porq necesito ayuda"
               ],
               "glosses": {
                 "Llamo porque necesito ayuda": "I call because I need help",
@@ -14464,31 +14806,42 @@
               "id": "es-u23-l2-e9",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "I stay home because it is raining",
-              "answer": "Me quedo en casa porque llueve",
+              "prompt": "She takes a coat because it is cold",
+              "answer": "Ella lleva abrigo porque hace frío",
+              "accepted": [
+                "Ella lleva abrigo xq hace frío",
+                "Ella lleva abrigo pq hace frío",
+                "Ella lleva abrigo porq hace frío"
+              ],
+              "informal": [
+                "Ella lleva abrigo xq hace frío",
+                "Ella lleva abrigo pq hace frío",
+                "Ella lleva abrigo porq hace frío"
+              ],
               "glosses": {
-                "I stay home because it is raining": "Me quedo en casa porque llueve",
-                "Me quedo en casa porque llueve": "I stay home because it is raining"
+                "She takes a coat because it is cold": "Ella lleva abrigo porque hace frío",
+                "Ella lleva abrigo porque hace frío": "She takes a coat because it is cold"
               }
             },
             {
               "id": "es-u23-l2-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "Bebo agua porque tengo sed",
-              "answer": "I drink water because I am thirsty",
-              "choices": [
-                "I stay home because it is raining",
-                "I don't buy it because it is expensive",
-                "I drink water because I am thirsty",
-                "I study because I like Spanish"
+              "type": "type",
+              "instruction": "Type the Spanish. Accents are optional.",
+              "prompt": "I call because I need help",
+              "answer": "Llamo porque necesito ayuda",
+              "accepted": [
+                "Llamo xq necesito ayuda",
+                "Llamo pq necesito ayuda",
+                "Llamo porq necesito ayuda"
+              ],
+              "informal": [
+                "Llamo xq necesito ayuda",
+                "Llamo pq necesito ayuda",
+                "Llamo porq necesito ayuda"
               ],
               "glosses": {
-                "I stay home because it is raining": "Me quedo en casa porque llueve",
-                "I don't buy it because it is expensive": "No lo compro porque es caro",
-                "I drink water because I am thirsty": "Bebo agua porque tengo sed",
-                "I study because I like Spanish": "Estudio porque me gusta el español",
-                "Bebo agua porque tengo sed": "I drink water because I am thirsty"
+                "I call because I need help": "Llamo porque necesito ayuda",
+                "Llamo porque necesito ayuda": "I call because I need help"
               }
             }
           ]
@@ -16044,6 +16397,16 @@
                 "El domingo vi a mis padres",
                 "El mar estaba frío pero agradable"
               ],
+              "accepted": [
+                "¿Qué tal el finde?",
+                "¿q tal el fin de semana?",
+                "¿q tal el finde?"
+              ],
+              "informal": [
+                "¿Qué tal el finde?",
+                "¿q tal el fin de semana?",
+                "¿q tal el finde?"
+              ],
               "glosses": {
                 "¿Qué tal el fin de semana?": "How was your weekend?",
                 "¿Y tú, qué hiciste?": "And you, what did you do?",
@@ -16137,11 +16500,21 @@
               "id": "es-u26-l1-e5",
               "type": "type",
               "instruction": "Type the Spanish. Accents are optional.",
-              "prompt": "I went to the beach with friends",
-              "answer": "Fui a la playa con amigos",
+              "prompt": "How was your weekend?",
+              "answer": "¿Qué tal el fin de semana?",
+              "accepted": [
+                "¿Qué tal el finde?",
+                "¿q tal el fin de semana?",
+                "¿q tal el finde?"
+              ],
+              "informal": [
+                "¿Qué tal el finde?",
+                "¿q tal el fin de semana?",
+                "¿q tal el finde?"
+              ],
               "glosses": {
-                "I went to the beach with friends": "Fui a la playa con amigos",
-                "Fui a la playa con amigos": "I went to the beach with friends"
+                "How was your weekend?": "¿Qué tal el fin de semana?",
+                "¿Qué tal el fin de semana?": "How was your weekend?"
               }
             },
             {
@@ -16213,6 +16586,16 @@
               "instruction": "Type the Spanish. Accents are optional.",
               "prompt": "How was your weekend?",
               "answer": "¿Qué tal el fin de semana?",
+              "accepted": [
+                "¿Qué tal el finde?",
+                "¿q tal el fin de semana?",
+                "¿q tal el finde?"
+              ],
+              "informal": [
+                "¿Qué tal el finde?",
+                "¿q tal el fin de semana?",
+                "¿q tal el finde?"
+              ],
               "glosses": {
                 "How was your weekend?": "¿Qué tal el fin de semana?",
                 "¿Qué tal el fin de semana?": "How was your weekend?"
@@ -16891,12 +17274,6 @@
       "lessonId": "es-u2-l3"
     },
     {
-      "id": "es-no-lo-se",
-      "target": "No lo sé",
-      "en": "I don't know",
-      "lessonId": "es-u2-l3"
-    },
-    {
       "id": "es-quien",
       "target": "¿Quién?",
       "en": "Who?",
@@ -17497,12 +17874,6 @@
       "lessonId": "es-u8-l2"
     },
     {
-      "id": "es-es-demasiado-caro",
-      "target": "Es demasiado caro",
-      "en": "It is too expensive",
-      "lessonId": "es-u8-l2"
-    },
-    {
       "id": "es-barato",
       "target": "barato",
       "en": "cheap",
@@ -18055,12 +18426,6 @@
       "lessonId": "es-u15-l1"
     },
     {
-      "id": "es-oficina",
-      "target": "oficina",
-      "en": "office",
-      "lessonId": "es-u15-l1"
-    },
-    {
       "id": "es-reunion",
       "target": "reunión",
       "en": "meeting",
@@ -18127,12 +18492,6 @@
       "lessonId": "es-u16-l1"
     },
     {
-      "id": "es-juego",
-      "target": "juego",
-      "en": "game",
-      "lessonId": "es-u16-l1"
-    },
-    {
       "id": "es-paseo",
       "target": "paseo",
       "en": "walk",
@@ -18157,9 +18516,9 @@
       "lessonId": "es-u16-l2"
     },
     {
-      "id": "es-doy-un-paseo",
-      "target": "Doy un paseo",
-      "en": "I go for a walk",
+      "id": "es-vemos-una-pelicula",
+      "target": "Vemos una película",
+      "en": "We watch a film",
       "lessonId": "es-u16-l2"
     },
     {
@@ -18307,12 +18666,6 @@
       "lessonId": "es-u18-l1"
     },
     {
-      "id": "es-un-dia-largo",
-      "target": "un día largo",
-      "en": "a long day",
-      "lessonId": "es-u18-l1"
-    },
-    {
       "id": "es-una-pelicula-corta",
       "target": "una película corta",
       "en": "a short film",
@@ -18347,12 +18700,6 @@
       "target": "Pareces feliz",
       "en": "You look happy",
       "lessonId": "es-u18-l2"
-    },
-    {
-      "id": "es-estoy-de-acuerdo",
-      "target": "Estoy de acuerdo",
-      "en": "I agree",
-      "lessonId": "es-u18-l3"
     },
     {
       "id": "es-en-mi-opinion",
@@ -18574,12 +18921,6 @@
       "id": "es-vi-una-pelicula",
       "target": "Vi una película",
       "en": "I watched a film",
-      "lessonId": "es-u21-l3"
-    },
-    {
-      "id": "es-no-dormi-bien",
-      "target": "No dormí bien",
-      "en": "I didn't sleep well",
       "lessonId": "es-u21-l3"
     },
     {

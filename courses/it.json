@@ -29,6 +29,15 @@
                 "Prego",
                 "Grazie"
               ],
+              "accepted": [
+                "Salve",
+                "ciao ciao",
+                "ciaone"
+              ],
+              "informal": [
+                "ciao ciao",
+                "ciaone"
+              ],
               "glosses": {
                 "Arrivederci": "Goodbye",
                 "Ciao": "Hello",
@@ -117,7 +126,13 @@
               "prompt": "Hello",
               "answer": "Ciao",
               "accepted": [
-                "Salve"
+                "Salve",
+                "ciao ciao",
+                "ciaone"
+              ],
+              "informal": [
+                "ciao ciao",
+                "ciaone"
               ],
               "glosses": {
                 "Hello": "Ciao",
@@ -190,34 +205,40 @@
               "id": "it-u1-l1-e9",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "Hello",
-              "answer": "Ciao",
+              "prompt": "Please",
+              "answer": "Per favore",
               "accepted": [
-                "Salve"
+                "perfavore",
+                "per piacere",
+                "x favore"
+              ],
+              "informal": [
+                "perfavore",
+                "x favore"
               ],
               "glosses": {
-                "Hello": "Ciao",
-                "Ciao": "Hello"
-              }
+                "Please": "Per favore",
+                "Per favore": "Please"
+              },
+              "vocabId": "it-per-favore"
             },
             {
               "id": "it-u1-l1-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "Arrivederci",
-              "answer": "Goodbye",
-              "choices": [
-                "No",
-                "Excuse me",
-                "Goodbye",
-                "Please"
+              "type": "type",
+              "instruction": "Type the Italian. Accents are optional.",
+              "prompt": "Thank you",
+              "answer": "Grazie",
+              "accepted": [
+                "grazie mille",
+                "mille grazie",
+                "grazie 1000"
+              ],
+              "informal": [
+                "grazie 1000"
               ],
               "glosses": {
-                "No": "No",
-                "Excuse me": "Scusa",
-                "Goodbye": "Arrivederci",
-                "Please": "Per favore",
-                "Arrivederci": "Goodbye"
+                "Thank you": "Grazie",
+                "Grazie": "Thank you"
               }
             }
           ]
@@ -1125,14 +1146,26 @@
                 "favore"
               ],
               "bank": [
-                "Chi",
+                "x",
                 "Parla",
-                "lo",
                 "Non",
                 "favore",
-                "per",
                 "più",
+                "piacere",
+                "perfavore",
+                "Chi",
+                "lo",
+                "per",
                 "piano"
+              ],
+              "accepted": [
+                "Parla più piano, perfavore",
+                "Parla più piano, per piacere",
+                "Parla più piano, x favore"
+              ],
+              "informal": [
+                "Parla più piano, perfavore",
+                "Parla più piano, x favore"
               ],
               "glosses": {
                 "Parla più piano, per favore": "Please speak more slowly",
@@ -1176,13 +1209,21 @@
               "id": "it-u2-l3-e5",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "I don't know",
-              "answer": "Non lo so",
+              "prompt": "Please speak more slowly",
+              "answer": "Parla più piano, per favore",
+              "accepted": [
+                "Parla più piano, perfavore",
+                "Parla più piano, per piacere",
+                "Parla più piano, x favore"
+              ],
+              "informal": [
+                "Parla più piano, perfavore",
+                "Parla più piano, x favore"
+              ],
               "glosses": {
-                "I don't know": "Non lo so",
-                "Non lo so": "I don't know"
-              },
-              "vocabId": "it-non-lo-so"
+                "Please speak more slowly": "Parla più piano, per favore",
+                "Parla più piano, per favore": "Please speak more slowly"
+              }
             },
             {
               "id": "it-u2-l3-e6",
@@ -1191,16 +1232,16 @@
               "spoken": "Chi?",
               "answer": "Who?",
               "choices": [
-                "What?",
-                "I don't know",
-                "Where?",
-                "Who?"
+                "I speak a little Italian",
+                "I don't understand",
+                "Who?",
+                "Please speak more slowly"
               ],
               "glosses": {
-                "What?": "Che cosa?",
-                "I don't know": "Non lo so",
-                "Where?": "Dove?",
+                "I speak a little Italian": "Parlo un po' di italiano",
+                "I don't understand": "Non capisco",
                 "Who?": "Chi?",
+                "Please speak more slowly": "Parla più piano, per favore",
                 "Chi?": "Who?"
               },
               "vocabId": "it-chi"
@@ -1212,16 +1253,16 @@
               "prompt": "What?",
               "answer": "Che cosa?",
               "choices": [
+                "Dove?",
+                "Parlo un po' di italiano",
                 "Non lo so",
-                "Parla più piano, per favore",
-                "Che cosa?",
-                "Chi?"
+                "Che cosa?"
               ],
               "glosses": {
+                "Dove?": "Where?",
+                "Parlo un po' di italiano": "I speak a little Italian",
                 "Non lo so": "I don't know",
-                "Parla più piano, per favore": "Please speak more slowly",
-                "Che cosa?": "What?",
-                "Chi?": "Who?"
+                "Che cosa?": "What?"
               },
               "vocabId": "it-che-cosa"
             },
@@ -1235,10 +1276,10 @@
                 "Dove"
               ],
               "bank": [
-                "cosa",
-                "Non",
-                "so",
-                "Dove"
+                "Dove",
+                "Di",
+                "italiano",
+                "favore"
               ],
               "glosses": {
                 "Dove?": "Where?",
@@ -1250,11 +1291,20 @@
               "id": "it-u2-l3-e9",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "I speak a little Italian",
-              "answer": "Parlo un po' di italiano",
+              "prompt": "Again, please",
+              "answer": "Di nuovo, per favore",
+              "accepted": [
+                "Di nuovo, perfavore",
+                "Di nuovo, per piacere",
+                "Di nuovo, x favore"
+              ],
+              "informal": [
+                "Di nuovo, perfavore",
+                "Di nuovo, x favore"
+              ],
               "glosses": {
-                "I speak a little Italian": "Parlo un po' di italiano",
-                "Parlo un po' di italiano": "I speak a little Italian"
+                "Again, please": "Di nuovo, per favore",
+                "Di nuovo, per favore": "Again, please"
               }
             },
             {
@@ -1264,16 +1314,16 @@
               "spoken": "Non capisco",
               "answer": "I don't understand",
               "choices": [
-                "I speak a little Italian",
-                "Where?",
                 "What?",
-                "I don't understand"
+                "Who?",
+                "I don't understand",
+                "I speak a little Italian"
               ],
               "glosses": {
-                "I speak a little Italian": "Parlo un po' di italiano",
-                "Where?": "Dove?",
                 "What?": "Che cosa?",
+                "Who?": "Chi?",
                 "I don't understand": "Non capisco",
+                "I speak a little Italian": "Parlo un po' di italiano",
                 "Non capisco": "I don't understand"
               }
             }
@@ -2343,6 +2393,15 @@
                 "Un caffè, per favore",
                 "Dell'acqua, per favore"
               ],
+              "accepted": [
+                "Un caffè, perfavore",
+                "Un caffè, per piacere",
+                "Un caffè, x favore"
+              ],
+              "informal": [
+                "Un caffè, perfavore",
+                "Un caffè, x favore"
+              ],
               "glosses": {
                 "Niente frutta a guscio, per favore": "No nuts, please",
                 "È buonissimo": "It is delicious",
@@ -2382,11 +2441,23 @@
               ],
               "bank": [
                 "conto",
-                "Non",
                 "troppo",
-                "favore",
+                "piacere",
+                "Non",
                 "Dell'acqua",
-                "per"
+                "perfavore",
+                "x",
+                "per",
+                "favore"
+              ],
+              "accepted": [
+                "Dell'acqua, perfavore",
+                "Dell'acqua, per piacere",
+                "Dell'acqua, x favore"
+              ],
+              "informal": [
+                "Dell'acqua, perfavore",
+                "Dell'acqua, x favore"
               ],
               "glosses": {
                 "Dell'acqua, per favore": "Some water, please",
@@ -2431,11 +2502,20 @@
               "id": "it-u4-l3-e5",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "No nuts, please",
-              "answer": "Niente frutta a guscio, per favore",
+              "prompt": "A coffee, please",
+              "answer": "Un caffè, per favore",
+              "accepted": [
+                "Un caffè, perfavore",
+                "Un caffè, per piacere",
+                "Un caffè, x favore"
+              ],
+              "informal": [
+                "Un caffè, perfavore",
+                "Un caffè, x favore"
+              ],
               "glosses": {
-                "No nuts, please": "Niente frutta a guscio, per favore",
-                "Niente frutta a guscio, per favore": "No nuts, please"
+                "A coffee, please": "Un caffè, per favore",
+                "Un caffè, per favore": "A coffee, please"
               }
             },
             {
@@ -2445,16 +2525,16 @@
               "spoken": "Non mangio carne",
               "answer": "I don't eat meat",
               "choices": [
-                "No nuts, please",
-                "I don't eat meat",
-                "Some water, please",
-                "It is too salty"
+                "More bread, please",
+                "It is too salty",
+                "The bill, please",
+                "I don't eat meat"
               ],
               "glosses": {
-                "No nuts, please": "Niente frutta a guscio, per favore",
-                "I don't eat meat": "Non mangio carne",
-                "Some water, please": "Dell'acqua, per favore",
+                "More bread, please": "Ancora pane, per favore",
                 "It is too salty": "È troppo salato",
+                "The bill, please": "Il conto, per favore",
+                "I don't eat meat": "Non mangio carne",
                 "Non mangio carne": "I don't eat meat"
               },
               "vocabId": "it-non-mangio-carne"
@@ -2466,16 +2546,25 @@
               "prompt": "More bread, please",
               "answer": "Ancora pane, per favore",
               "choices": [
-                "Niente frutta a guscio, per favore",
                 "È buonissimo",
-                "Ancora pane, per favore",
-                "Il conto, per favore"
+                "È troppo salato",
+                "Un caffè, per favore",
+                "Ancora pane, per favore"
+              ],
+              "accepted": [
+                "Ancora pane, perfavore",
+                "Ancora pane, per piacere",
+                "Ancora pane, x favore"
+              ],
+              "informal": [
+                "Ancora pane, perfavore",
+                "Ancora pane, x favore"
               ],
               "glosses": {
-                "Niente frutta a guscio, per favore": "No nuts, please",
                 "È buonissimo": "It is delicious",
-                "Ancora pane, per favore": "More bread, please",
-                "Il conto, per favore": "The bill, please"
+                "È troppo salato": "It is too salty",
+                "Un caffè, per favore": "A coffee, please",
+                "Ancora pane, per favore": "More bread, please"
               }
             },
             {
@@ -2490,11 +2579,11 @@
                 "salato"
               ],
               "bank": [
-                "favore",
+                "mangio",
                 "salato",
                 "conto",
                 "troppo",
-                "Ancora",
+                "Non",
                 "È"
               ],
               "glosses": {
@@ -2507,31 +2596,40 @@
               "id": "it-u4-l3-e9",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "A coffee, please",
-              "answer": "Un caffè, per favore",
+              "prompt": "Some water, please",
+              "answer": "Dell'acqua, per favore",
+              "accepted": [
+                "Dell'acqua, perfavore",
+                "Dell'acqua, per piacere",
+                "Dell'acqua, x favore"
+              ],
+              "informal": [
+                "Dell'acqua, perfavore",
+                "Dell'acqua, x favore"
+              ],
               "glosses": {
-                "A coffee, please": "Un caffè, per favore",
-                "Un caffè, per favore": "A coffee, please"
+                "Some water, please": "Dell'acqua, per favore",
+                "Dell'acqua, per favore": "Some water, please"
               }
             },
             {
               "id": "it-u4-l3-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "Il conto, per favore",
-              "answer": "The bill, please",
-              "choices": [
-                "More bread, please",
-                "It is delicious",
-                "It is too salty",
-                "The bill, please"
+              "type": "type",
+              "instruction": "Type the Italian. Accents are optional.",
+              "prompt": "More bread, please",
+              "answer": "Ancora pane, per favore",
+              "accepted": [
+                "Ancora pane, perfavore",
+                "Ancora pane, per piacere",
+                "Ancora pane, x favore"
+              ],
+              "informal": [
+                "Ancora pane, perfavore",
+                "Ancora pane, x favore"
               ],
               "glosses": {
                 "More bread, please": "Ancora pane, per favore",
-                "It is delicious": "È buonissimo",
-                "It is too salty": "È troppo salato",
-                "The bill, please": "Il conto, per favore",
-                "Il conto, per favore": "The bill, please"
+                "Ancora pane, per favore": "More bread, please"
               }
             }
           ]
@@ -4659,6 +4757,15 @@
                 "Un biglietto, per favore",
                 "chiuso"
               ],
+              "accepted": [
+                "Un biglietto, perfavore",
+                "Un biglietto, per piacere",
+                "Un biglietto, x favore"
+              ],
+              "informal": [
+                "Un biglietto, perfavore",
+                "Un biglietto, x favore"
+              ],
               "glosses": {
                 "Ho bisogno di un taxi": "I need a taxi",
                 "economico": "cheap",
@@ -4751,13 +4858,21 @@
               "id": "it-u8-l2-e5",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "It is too expensive",
-              "answer": "È troppo caro",
+              "prompt": "One ticket, please",
+              "answer": "Un biglietto, per favore",
+              "accepted": [
+                "Un biglietto, perfavore",
+                "Un biglietto, per piacere",
+                "Un biglietto, x favore"
+              ],
+              "informal": [
+                "Un biglietto, perfavore",
+                "Un biglietto, x favore"
+              ],
               "glosses": {
-                "It is too expensive": "È troppo caro",
-                "È troppo caro": "It is too expensive"
-              },
-              "vocabId": "it-e-troppo-caro"
+                "One ticket, please": "Un biglietto, per favore",
+                "Un biglietto, per favore": "One ticket, please"
+              }
             },
             {
               "id": "it-u8-l2-e6",
@@ -4827,6 +4942,15 @@
               "instruction": "Type the Italian. Accents are optional.",
               "prompt": "One ticket, please",
               "answer": "Un biglietto, per favore",
+              "accepted": [
+                "Un biglietto, perfavore",
+                "Un biglietto, per piacere",
+                "Un biglietto, x favore"
+              ],
+              "informal": [
+                "Un biglietto, perfavore",
+                "Un biglietto, x favore"
+              ],
               "glosses": {
                 "One ticket, please": "Un biglietto, per favore",
                 "Un biglietto, per favore": "One ticket, please"
@@ -8098,14 +8222,26 @@
                 "favore"
               ],
               "bank": [
-                "medico",
-                "mi",
-                "serve",
-                "Puoi",
-                "Chiama",
                 "un",
+                "x",
+                "piacere",
+                "medico",
+                "serve",
+                "perfavore",
+                "mi",
+                "Chiama",
                 "per",
+                "Puoi",
                 "favore"
+              ],
+              "accepted": [
+                "Chiama un medico, perfavore",
+                "Chiama un medico, per piacere",
+                "Chiama un medico, x favore"
+              ],
+              "informal": [
+                "Chiama un medico, perfavore",
+                "Chiama un medico, x favore"
               ],
               "glosses": {
                 "Chiama un medico, per favore": "Call a doctor, please",
@@ -8150,11 +8286,20 @@
               "id": "it-u13-l3-e5",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "My foot hurts",
-              "answer": "Mi fa male il piede",
+              "prompt": "Call a doctor, please",
+              "answer": "Chiama un medico, per favore",
+              "accepted": [
+                "Chiama un medico, perfavore",
+                "Chiama un medico, per piacere",
+                "Chiama un medico, x favore"
+              ],
+              "informal": [
+                "Chiama un medico, perfavore",
+                "Chiama un medico, x favore"
+              ],
               "glosses": {
-                "My foot hurts": "Mi fa male il piede",
-                "Mi fa male il piede": "My foot hurts"
+                "Call a doctor, please": "Chiama un medico, per favore",
+                "Chiama un medico, per favore": "Call a doctor, please"
               }
             },
             {
@@ -8164,16 +8309,16 @@
               "spoken": "Non mi sento bene",
               "answer": "I don't feel well",
               "choices": [
-                "I don't feel well",
                 "I am allergic to nuts",
-                "I need medicine",
-                "My foot hurts"
+                "My foot hurts",
+                "Can you help me?",
+                "I don't feel well"
               ],
               "glosses": {
-                "I don't feel well": "Non mi sento bene",
                 "I am allergic to nuts": "Sono allergico alla frutta a guscio",
-                "I need medicine": "Mi serve una medicina",
                 "My foot hurts": "Mi fa male il piede",
+                "Can you help me?": "Puoi aiutarmi?",
+                "I don't feel well": "Non mi sento bene",
                 "Non mi sento bene": "I don't feel well"
               }
             },
@@ -8184,16 +8329,16 @@
               "prompt": "Can you help me?",
               "answer": "Puoi aiutarmi?",
               "choices": [
-                "Dov'è l'ospedale?",
                 "Puoi aiutarmi?",
-                "Grazie, dottore",
-                "Non mi sento bene"
+                "Mi serve una medicina",
+                "Dov'è l'ospedale?",
+                "Grazie, dottore"
               ],
               "glosses": {
-                "Dov'è l'ospedale?": "Where is the hospital?",
                 "Puoi aiutarmi?": "Can you help me?",
-                "Grazie, dottore": "Thank you, doctor",
-                "Non mi sento bene": "I don't feel well"
+                "Mi serve una medicina": "I need medicine",
+                "Dov'è l'ospedale?": "Where is the hospital?",
+                "Grazie, dottore": "Thank you, doctor"
               },
               "vocabId": "it-puoi-aiutarmi"
             },
@@ -8208,11 +8353,11 @@
                 "dottore"
               ],
               "bank": [
+                "guscio",
+                "serve",
                 "dottore",
-                "Mi",
-                "aiutarmi",
                 "Grazie",
-                "serve"
+                "allergico"
               ],
               "glosses": {
                 "Grazie, dottore": "Thank you, doctor",
@@ -8238,16 +8383,16 @@
               "spoken": "Mi serve una medicina",
               "answer": "I need medicine",
               "choices": [
-                "Call a doctor, please",
-                "I don't feel well",
+                "I am allergic to nuts",
                 "I need medicine",
-                "I am allergic to nuts"
+                "Call a doctor, please",
+                "I don't feel well"
               ],
               "glosses": {
+                "I am allergic to nuts": "Sono allergico alla frutta a guscio",
+                "I need medicine": "Mi serve una medicina",
                 "Call a doctor, please": "Chiama un medico, per favore",
                 "I don't feel well": "Non mi sento bene",
-                "I need medicine": "Mi serve una medicina",
-                "I am allergic to nuts": "Sono allergico alla frutta a guscio",
                 "Mi serve una medicina": "I need medicine"
               }
             }
@@ -8578,7 +8723,8 @@
               "glosses": {
                 "That is too expensive": "È troppo caro",
                 "È troppo caro": "That is too expensive"
-              }
+              },
+              "vocabId": "it-e-troppo-caro"
             },
             {
               "id": "it-u14-l2-e6",
@@ -9648,13 +9794,19 @@
               "id": "it-u16-l1-e5",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "game",
-              "answer": "gioco",
+              "prompt": "weekend",
+              "answer": "fine settimana",
+              "accepted": [
+                "weekend"
+              ],
+              "informal": [
+                "weekend"
+              ],
               "glosses": {
-                "game": "gioco",
-                "gioco": "game"
+                "weekend": "fine settimana",
+                "fine settimana": "weekend"
               },
-              "vocabId": "it-gioco"
+              "vocabId": "it-fine-settimana"
             },
             {
               "id": "it-u16-l1-e6",
@@ -9708,17 +9860,23 @@
                 "settimana"
               ],
               "bank": [
+                "libreria",
+                "weekend",
                 "sport",
                 "fine",
-                "libreria",
                 "musica",
                 "settimana"
+              ],
+              "accepted": [
+                "weekend"
+              ],
+              "informal": [
+                "weekend"
               ],
               "glosses": {
                 "fine settimana": "weekend",
                 "weekend": "fine settimana"
-              },
-              "vocabId": "it-fine-settimana"
+              }
             },
             {
               "id": "it-u16-l1-e9",
@@ -9738,16 +9896,16 @@
               "spoken": "film",
               "answer": "film",
               "choices": [
-                "film",
                 "game",
-                "music",
-                "sport"
+                "walk",
+                "film",
+                "weekend"
               ],
               "glosses": {
-                "film": "film",
                 "game": "gioco",
-                "music": "musica",
-                "sport": "sport"
+                "walk": "passeggiata",
+                "film": "film",
+                "weekend": "fine settimana"
               },
               "vocabId": "it-film"
             }
@@ -10080,6 +10238,12 @@
               "instruction": "Type the Italian. Accents are optional.",
               "prompt": "I am free this weekend",
               "answer": "Questo fine settimana sono libero",
+              "accepted": [
+                "Questo weekend sono libero"
+              ],
+              "informal": [
+                "Questo weekend sono libero"
+              ],
               "glosses": {
                 "I am free this weekend": "Questo fine settimana sono libero",
                 "Questo fine settimana sono libero": "I am free this weekend"
@@ -14089,6 +14253,16 @@
                 "Perché il negozio è chiuso?",
                 "Perché sei felice?"
               ],
+              "accepted": [
+                "xk",
+                "xke",
+                "pk"
+              ],
+              "informal": [
+                "xk",
+                "xke",
+                "pk"
+              ],
               "glosses": {
                 "perché": "why",
                 "Perché ho lavorato tanto": "Because I worked a lot",
@@ -14130,12 +14304,25 @@
                 "stanco"
               ],
               "bank": [
-                "famiglia",
-                "sei",
                 "il",
-                "chiuso",
+                "pk",
+                "sei",
+                "famiglia",
+                "xk",
                 "stanco",
+                "xke",
+                "chiuso",
                 "Perché"
+              ],
+              "accepted": [
+                "xk sei stanco?",
+                "xke sei stanco?",
+                "pk sei stanco?"
+              ],
+              "informal": [
+                "xk sei stanco?",
+                "xke sei stanco?",
+                "pk sei stanco?"
               ],
               "glosses": {
                 "Perché sei stanco?": "Why are you tired?",
@@ -14180,11 +14367,21 @@
               "id": "it-u23-l1-e5",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "Why is the shop closed?",
-              "answer": "Perché il negozio è chiuso?",
+              "prompt": "why",
+              "answer": "perché",
+              "accepted": [
+                "xk",
+                "xke",
+                "pk"
+              ],
+              "informal": [
+                "xk",
+                "xke",
+                "pk"
+              ],
               "glosses": {
-                "Why is the shop closed?": "Perché il negozio è chiuso?",
-                "Perché il negozio è chiuso?": "Why is the shop closed?"
+                "why": "perché",
+                "perché": "why"
               }
             },
             {
@@ -14194,16 +14391,16 @@
               "spoken": "Perché è domenica",
               "answer": "Because it is Sunday",
               "choices": [
-                "Because I worked a lot",
-                "Because it is Sunday",
                 "Why are you tired?",
-                "Why is the shop closed?"
+                "Because it is Sunday",
+                "why",
+                "Because I worked a lot"
               ],
               "glosses": {
-                "Because I worked a lot": "Perché ho lavorato tanto",
-                "Because it is Sunday": "Perché è domenica",
                 "Why are you tired?": "Perché sei stanco?",
-                "Why is the shop closed?": "Perché il negozio è chiuso?",
+                "Because it is Sunday": "Perché è domenica",
+                "why": "perché",
+                "Because I worked a lot": "Perché ho lavorato tanto",
                 "Perché è domenica": "Because it is Sunday"
               },
               "vocabId": "it-perche-e-domenica"
@@ -14219,6 +14416,16 @@
                 "Perché è domenica",
                 "Perché ho visto la mia famiglia",
                 "perché"
+              ],
+              "accepted": [
+                "xk sei felice?",
+                "xke sei felice?",
+                "pk sei felice?"
+              ],
+              "informal": [
+                "xk sei felice?",
+                "xke sei felice?",
+                "pk sei felice?"
               ],
               "glosses": {
                 "Perché sei felice?": "Why are you happy?",
@@ -14244,14 +14451,27 @@
               ],
               "bank": [
                 "Perché",
-                "famiglia",
                 "ho",
                 "questo",
+                "xk",
                 "stanco",
-                "la",
                 "visto",
+                "la",
+                "famiglia",
                 "è",
-                "mia"
+                "mia",
+                "pk",
+                "xke"
+              ],
+              "accepted": [
+                "xk ho visto la mia famiglia",
+                "xke ho visto la mia famiglia",
+                "pk ho visto la mia famiglia"
+              ],
+              "informal": [
+                "xk ho visto la mia famiglia",
+                "xke ho visto la mia famiglia",
+                "pk ho visto la mia famiglia"
               ],
               "glosses": {
                 "Perché ho visto la mia famiglia": "Because I saw my family",
@@ -14262,33 +14482,43 @@
               "id": "it-u23-l1-e9",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "why",
-              "answer": "perché",
+              "prompt": "Why is the shop closed?",
+              "answer": "Perché il negozio è chiuso?",
+              "accepted": [
+                "xk il negozio è chiuso?",
+                "xke il negozio è chiuso?",
+                "pk il negozio è chiuso?"
+              ],
+              "informal": [
+                "xk il negozio è chiuso?",
+                "xke il negozio è chiuso?",
+                "pk il negozio è chiuso?"
+              ],
               "glosses": {
-                "why": "perché",
-                "perché": "why"
+                "Why is the shop closed?": "Perché il negozio è chiuso?",
+                "Perché il negozio è chiuso?": "Why is the shop closed?"
               }
             },
             {
               "id": "it-u23-l1-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "per questo",
-              "answer": "for this reason",
-              "choices": [
-                "Because I worked a lot",
-                "for this reason",
-                "Why are you tired?",
-                "Why is the shop closed?"
+              "type": "type",
+              "instruction": "Type the Italian. Accents are optional.",
+              "prompt": "Because I saw my family",
+              "answer": "Perché ho visto la mia famiglia",
+              "accepted": [
+                "xk ho visto la mia famiglia",
+                "xke ho visto la mia famiglia",
+                "pk ho visto la mia famiglia"
+              ],
+              "informal": [
+                "xk ho visto la mia famiglia",
+                "xke ho visto la mia famiglia",
+                "pk ho visto la mia famiglia"
               ],
               "glosses": {
-                "Because I worked a lot": "Perché ho lavorato tanto",
-                "for this reason": "per questo",
-                "Why are you tired?": "Perché sei stanco?",
-                "Why is the shop closed?": "Perché il negozio è chiuso?",
-                "per questo": "for this reason"
-              },
-              "note": "Perché asks why and also means because. Per questo is for this reason."
+                "Because I saw my family": "Perché ho visto la mia famiglia",
+                "Perché ho visto la mia famiglia": "Because I saw my family"
+              }
             }
           ]
         },
@@ -14308,6 +14538,16 @@
                 "Mangiamo presto perché abbiamo fame",
                 "Bevo acqua perché ho sete",
                 "Resto a casa perché piove"
+              ],
+              "accepted": [
+                "Resto a casa xk piove",
+                "Resto a casa xke piove",
+                "Resto a casa pk piove"
+              ],
+              "informal": [
+                "Resto a casa xk piove",
+                "Resto a casa xke piove",
+                "Resto a casa pk piove"
               ],
               "glosses": {
                 "Studio perché mi piace l'italiano": "I study because I like Italian",
@@ -14349,14 +14589,27 @@
                 "l'italiano"
               ],
               "bank": [
+                "pk",
                 "l'italiano",
+                "xk",
+                "perché",
                 "di",
-                "piace",
-                "mi",
                 "lo",
                 "è",
-                "perché",
+                "xke",
+                "piace",
+                "mi",
                 "Studio"
+              ],
+              "accepted": [
+                "Studio xk mi piace l'italiano",
+                "Studio xke mi piace l'italiano",
+                "Studio pk mi piace l'italiano"
+              ],
+              "informal": [
+                "Studio xk mi piace l'italiano",
+                "Studio xke mi piace l'italiano",
+                "Studio pk mi piace l'italiano"
               ],
               "glosses": {
                 "Studio perché mi piace l'italiano": "I study because I like Italian",
@@ -14400,11 +14653,21 @@
               "id": "it-u23-l2-e5",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "She takes a coat because it is cold",
-              "answer": "Lei mette il cappotto perché fa freddo",
+              "prompt": "I stay home because it is raining",
+              "answer": "Resto a casa perché piove",
+              "accepted": [
+                "Resto a casa xk piove",
+                "Resto a casa xke piove",
+                "Resto a casa pk piove"
+              ],
+              "informal": [
+                "Resto a casa xk piove",
+                "Resto a casa xke piove",
+                "Resto a casa pk piove"
+              ],
               "glosses": {
-                "She takes a coat because it is cold": "Lei mette il cappotto perché fa freddo",
-                "Lei mette il cappotto perché fa freddo": "She takes a coat because it is cold"
+                "I stay home because it is raining": "Resto a casa perché piove",
+                "Resto a casa perché piove": "I stay home because it is raining"
               }
             },
             {
@@ -14414,15 +14677,15 @@
               "spoken": "Non lo compro perché è caro",
               "answer": "I don't buy it because it is expensive",
               "choices": [
-                "He rests because he is ill",
+                "We eat early because we are hungry",
+                "I call because I need help",
                 "I don't buy it because it is expensive",
-                "I stay home because it is raining",
                 "I drink water because I am thirsty"
               ],
               "glosses": {
-                "He rests because he is ill": "Lui si riposa perché è malato",
+                "We eat early because we are hungry": "Mangiamo presto perché abbiamo fame",
+                "I call because I need help": "Chiamo perché ho bisogno di aiuto",
                 "I don't buy it because it is expensive": "Non lo compro perché è caro",
-                "I stay home because it is raining": "Resto a casa perché piove",
                 "I drink water because I am thirsty": "Bevo acqua perché ho sete",
                 "Non lo compro perché è caro": "I don't buy it because it is expensive"
               }
@@ -14434,15 +14697,25 @@
               "prompt": "He rests because he is ill",
               "answer": "Lui si riposa perché è malato",
               "choices": [
-                "Non lo compro perché è caro",
-                "Lui si riposa perché è malato",
                 "Bevo acqua perché ho sete",
+                "Lui si riposa perché è malato",
+                "Lei mette il cappotto perché fa freddo",
                 "Resto a casa perché piove"
               ],
+              "accepted": [
+                "Lui si riposa xk è malato",
+                "Lui si riposa xke è malato",
+                "Lui si riposa pk è malato"
+              ],
+              "informal": [
+                "Lui si riposa xk è malato",
+                "Lui si riposa xke è malato",
+                "Lui si riposa pk è malato"
+              ],
               "glosses": {
-                "Non lo compro perché è caro": "I don't buy it because it is expensive",
-                "Lui si riposa perché è malato": "He rests because he is ill",
                 "Bevo acqua perché ho sete": "I drink water because I am thirsty",
+                "Lui si riposa perché è malato": "He rests because he is ill",
+                "Lei mette il cappotto perché fa freddo": "She takes a coat because it is cold",
                 "Resto a casa perché piove": "I stay home because it is raining"
               }
             },
@@ -14461,15 +14734,28 @@
                 "aiuto"
               ],
               "bank": [
+                "xke",
                 "Non",
-                "di",
-                "perché",
-                "aiuto",
-                "sete",
+                "xk",
                 "lo",
                 "ho",
+                "pk",
+                "aiuto",
+                "perché",
+                "sete",
+                "di",
                 "Chiamo",
                 "bisogno"
+              ],
+              "accepted": [
+                "Chiamo xk ho bisogno di aiuto",
+                "Chiamo xke ho bisogno di aiuto",
+                "Chiamo pk ho bisogno di aiuto"
+              ],
+              "informal": [
+                "Chiamo xk ho bisogno di aiuto",
+                "Chiamo xke ho bisogno di aiuto",
+                "Chiamo pk ho bisogno di aiuto"
               ],
               "glosses": {
                 "Chiamo perché ho bisogno di aiuto": "I call because I need help",
@@ -14480,31 +14766,42 @@
               "id": "it-u23-l2-e9",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "I stay home because it is raining",
-              "answer": "Resto a casa perché piove",
+              "prompt": "She takes a coat because it is cold",
+              "answer": "Lei mette il cappotto perché fa freddo",
+              "accepted": [
+                "Lei mette il cappotto xk fa freddo",
+                "Lei mette il cappotto xke fa freddo",
+                "Lei mette il cappotto pk fa freddo"
+              ],
+              "informal": [
+                "Lei mette il cappotto xk fa freddo",
+                "Lei mette il cappotto xke fa freddo",
+                "Lei mette il cappotto pk fa freddo"
+              ],
               "glosses": {
-                "I stay home because it is raining": "Resto a casa perché piove",
-                "Resto a casa perché piove": "I stay home because it is raining"
+                "She takes a coat because it is cold": "Lei mette il cappotto perché fa freddo",
+                "Lei mette il cappotto perché fa freddo": "She takes a coat because it is cold"
               }
             },
             {
               "id": "it-u23-l2-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "Bevo acqua perché ho sete",
-              "answer": "I drink water because I am thirsty",
-              "choices": [
-                "I drink water because I am thirsty",
-                "We eat early because we are hungry",
-                "I study because I like Italian",
-                "I call because I need help"
+              "type": "type",
+              "instruction": "Type the Italian. Accents are optional.",
+              "prompt": "I call because I need help",
+              "answer": "Chiamo perché ho bisogno di aiuto",
+              "accepted": [
+                "Chiamo xk ho bisogno di aiuto",
+                "Chiamo xke ho bisogno di aiuto",
+                "Chiamo pk ho bisogno di aiuto"
+              ],
+              "informal": [
+                "Chiamo xk ho bisogno di aiuto",
+                "Chiamo xke ho bisogno di aiuto",
+                "Chiamo pk ho bisogno di aiuto"
               ],
               "glosses": {
-                "I drink water because I am thirsty": "Bevo acqua perché ho sete",
-                "We eat early because we are hungry": "Mangiamo presto perché abbiamo fame",
-                "I study because I like Italian": "Studio perché mi piace l'italiano",
                 "I call because I need help": "Chiamo perché ho bisogno di aiuto",
-                "Bevo acqua perché ho sete": "I drink water because I am thirsty"
+                "Chiamo perché ho bisogno di aiuto": "I call because I need help"
               }
             }
           ]
@@ -16060,6 +16357,12 @@
                 "E tu, che cosa hai fatto?",
                 "Sono andato al mare con gli amici"
               ],
+              "accepted": [
+                "Com'è andato il weekend?"
+              ],
+              "informal": [
+                "Com'è andato il weekend?"
+              ],
               "glosses": {
                 "Com'è andato il fine settimana?": "How was your weekend?",
                 "È stato tranquillo, sono rimasto a casa": "It was quiet, I stayed home",
@@ -16153,11 +16456,17 @@
               "id": "it-u26-l1-e5",
               "type": "type",
               "instruction": "Type the Italian. Accents are optional.",
-              "prompt": "I went to the beach with friends",
-              "answer": "Sono andato al mare con gli amici",
+              "prompt": "How was your weekend?",
+              "answer": "Com'è andato il fine settimana?",
+              "accepted": [
+                "Com'è andato il weekend?"
+              ],
+              "informal": [
+                "Com'è andato il weekend?"
+              ],
               "glosses": {
-                "I went to the beach with friends": "Sono andato al mare con gli amici",
-                "Sono andato al mare con gli amici": "I went to the beach with friends"
+                "How was your weekend?": "Com'è andato il fine settimana?",
+                "Com'è andato il fine settimana?": "How was your weekend?"
               }
             },
             {
@@ -16230,6 +16539,12 @@
               "instruction": "Type the Italian. Accents are optional.",
               "prompt": "How was your weekend?",
               "answer": "Com'è andato il fine settimana?",
+              "accepted": [
+                "Com'è andato il weekend?"
+              ],
+              "informal": [
+                "Com'è andato il weekend?"
+              ],
               "glosses": {
                 "How was your weekend?": "Com'è andato il fine settimana?",
                 "Com'è andato il fine settimana?": "How was your weekend?"
@@ -16726,6 +17041,12 @@
       "lessonId": "it-u1-l1"
     },
     {
+      "id": "it-per-favore",
+      "target": "Per favore",
+      "en": "Please",
+      "lessonId": "it-u1-l1"
+    },
+    {
       "id": "it-buongiorno",
       "target": "Buongiorno",
       "en": "Good morning",
@@ -16897,12 +17218,6 @@
       "id": "it-non-capisco",
       "target": "Non capisco",
       "en": "I don't understand",
-      "lessonId": "it-u2-l3"
-    },
-    {
-      "id": "it-non-lo-so",
-      "target": "Non lo so",
-      "en": "I don't know",
       "lessonId": "it-u2-l3"
     },
     {
@@ -17530,12 +17845,6 @@
       "lessonId": "it-u8-l2"
     },
     {
-      "id": "it-e-troppo-caro",
-      "target": "È troppo caro",
-      "en": "It is too expensive",
-      "lessonId": "it-u8-l2"
-    },
-    {
       "id": "it-economico",
       "target": "economico",
       "en": "cheap",
@@ -18040,6 +18349,12 @@
       "lessonId": "it-u14-l2"
     },
     {
+      "id": "it-e-troppo-caro",
+      "target": "È troppo caro",
+      "en": "That is too expensive",
+      "lessonId": "it-u14-l2"
+    },
+    {
       "id": "it-questo-costa-meno",
       "target": "Questo costa meno",
       "en": "This one is cheaper",
@@ -18166,9 +18481,9 @@
       "lessonId": "it-u16-l1"
     },
     {
-      "id": "it-gioco",
-      "target": "gioco",
-      "en": "game",
+      "id": "it-fine-settimana",
+      "target": "fine settimana",
+      "en": "weekend",
       "lessonId": "it-u16-l1"
     },
     {
@@ -18181,12 +18496,6 @@
       "id": "it-amico",
       "target": "amico",
       "en": "friend",
-      "lessonId": "it-u16-l1"
-    },
-    {
-      "id": "it-fine-settimana",
-      "target": "fine settimana",
-      "en": "weekend",
       "lessonId": "it-u16-l1"
     },
     {

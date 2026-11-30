@@ -1,27 +1,27 @@
 {
   "format": 1,
-  "contentVersion": 1,
-  "latestAppVersion": "1.2.1",
+  "contentVersion": 2,
+  "latestAppVersion": "1.2.2",
   "files": [
     {
       "path": "courses/es.json",
-      "sha256": "07f066f7d53e2d06b5d469209a80619382791a1bc298a92ac8d4a0532c8388f2",
-      "bytes": 610125
+      "sha256": "b353f82ab1fc0e14f978c2adacbb45cb85dbadc0e7687086a9dd767f5bdece48",
+      "bytes": 620352
     },
     {
       "path": "courses/id.json",
-      "sha256": "5eb8d6101133e4da340afda0d5c560fcff76f25cf824ac75b5c0a5f5d8208be9",
-      "bytes": 617659
+      "sha256": "839632c713acf10f2181679ca7a5fd95cce8033131c988d16650f7208939c9eb",
+      "bytes": 634998
     },
     {
       "path": "courses/it.json",
-      "sha256": "74d569b1128566dfced3bc015c10899759c3aef5725e651e8913b6bd6ee84bd6",
-      "bytes": 611059
+      "sha256": "a3e6275f82fc532c454dace877b31d9d27e6a9f21765e8519a4d32946b2273a8",
+      "bytes": 620850
     },
     {
       "path": "courses/pl.json",
-      "sha256": "53773c90401b488c27472514547999f5ad858966e64634b8c5289f299a76f853",
-      "bytes": 627170
+      "sha256": "fd8959c4b2df8e047c7871d8b8a889473ebbd4ffd85735a168b9f88e4b88b097",
+      "bytes": 628927
     },
     {
       "path": "audio/credits.json",

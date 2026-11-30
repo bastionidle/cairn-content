@@ -29,6 +29,16 @@
                 "Cześć",
                 "Nie ma za co"
               ],
+              "accepted": [
+                "Hej",
+                "siema",
+                "siemka"
+              ],
+              "informal": [
+                "Hej",
+                "siema",
+                "siemka"
+              ],
               "glosses": {
                 "Nie": "No",
                 "Dziękuję": "Thank you",
@@ -118,7 +128,14 @@
               "prompt": "Hello",
               "answer": "Cześć",
               "accepted": [
-                "Hej"
+                "Hej",
+                "siema",
+                "siemka"
+              ],
+              "informal": [
+                "Hej",
+                "siema",
+                "siemka"
               ],
               "glosses": {
                 "Hello": "Cześć",
@@ -158,6 +175,9 @@
                 "Nie ma za co",
                 "Dziękuję"
               ],
+              "accepted": [
+                "Proszę"
+              ],
               "glosses": {
                 "Tak": "Yes",
                 "Przepraszam": "Excuse me",
@@ -190,34 +210,34 @@
               "id": "pl-u1-l1-e9",
               "type": "type",
               "instruction": "Type the Polish. Marks such as ł, ś, and ó are optional.",
-              "prompt": "You're welcome",
-              "answer": "Nie ma za co",
+              "prompt": "Goodbye",
+              "answer": "Do widzenia",
               "accepted": [
-                "Proszę"
+                "pa"
+              ],
+              "informal": [
+                "pa"
               ],
               "glosses": {
-                "You're welcome": "Nie ma za co",
-                "Nie ma za co": "You're welcome"
+                "Goodbye": "Do widzenia",
+                "Do widzenia": "Goodbye"
               }
             },
             {
               "id": "pl-u1-l1-e10",
-              "type": "listen",
-              "instruction": "Listen, then pick the meaning",
-              "spoken": "Do widzenia",
-              "answer": "Goodbye",
-              "choices": [
-                "Yes",
-                "Excuse me",
-                "Goodbye",
-                "Hello"
+              "type": "type",
+              "instruction": "Type the Polish. Marks such as ł, ś, and ó are optional.",
+              "prompt": "Thank you",
+              "answer": "Dziękuję",
+              "accepted": [
+                "dzięki"
+              ],
+              "informal": [
+                "dzięki"
               ],
               "glosses": {
-                "Yes": "Tak",
-                "Excuse me": "Przepraszam",
-                "Goodbye": "Do widzenia",
-                "Hello": "Cześć",
-                "Do widzenia": "Goodbye"
+                "Thank you": "Dziękuję",
+                "Dziękuję": "Thank you"
               }
             }
           ]
@@ -325,13 +345,21 @@
               "id": "pl-u1-l2-e5",
               "type": "type",
               "instruction": "Type the Polish. Marks such as ł, ś, and ó are optional.",
-              "prompt": "See you tomorrow",
-              "answer": "Do jutra",
+              "prompt": "Bye for now",
+              "answer": "Na razie",
+              "accepted": [
+                "nara",
+                "narazie"
+              ],
+              "informal": [
+                "nara",
+                "narazie"
+              ],
               "glosses": {
-                "See you tomorrow": "Do jutra",
-                "Do jutra": "See you tomorrow"
+                "Bye for now": "Na razie",
+                "Na razie": "Bye for now"
               },
-              "vocabId": "pl-do-jutra"
+              "vocabId": "pl-na-razie"
             },
             {
               "id": "pl-u1-l2-e6",
@@ -351,8 +379,7 @@
                 "Good evening": "Dobry wieczór",
                 "Welcome": "Witamy",
                 "Na razie": "Bye for now"
-              },
-              "vocabId": "pl-na-razie"
+              }
             },
             {
               "id": "pl-u1-l2-e7",
@@ -6248,13 +6275,19 @@
               "id": "pl-u10-l3-e5",
               "type": "type",
               "instruction": "Type the Polish. Marks such as ł, ś, and ó are optional.",
-              "prompt": "I will take the coat",
-              "answer": "Biorę ten płaszcz",
+              "prompt": "Thank you, I am just looking",
+              "answer": "Dziękuję, tylko oglądam",
+              "accepted": [
+                "dzięki, tylko oglądam"
+              ],
+              "informal": [
+                "dzięki, tylko oglądam"
+              ],
               "glosses": {
-                "I will take the coat": "Biorę ten płaszcz",
-                "Biorę ten płaszcz": "I will take the coat"
+                "Thank you, I am just looking": "Dziękuję, tylko oglądam",
+                "Dziękuję, tylko oglądam": "Thank you, I am just looking"
               },
-              "vocabId": "pl-biore-ten-plaszcz"
+              "vocabId": "pl-dziekuje-tylko-ogladam"
             },
             {
               "id": "pl-u10-l3-e6",
@@ -6309,18 +6342,24 @@
                 "oglądam"
               ],
               "bank": [
+                "dzięki",
                 "Poproszę",
-                "jest",
                 "oglądam",
                 "Czy",
+                "jest",
                 "tylko",
                 "Dziękuję"
+              ],
+              "accepted": [
+                "dzięki, tylko oglądam"
+              ],
+              "informal": [
+                "dzięki, tylko oglądam"
               ],
               "glosses": {
                 "Dziękuję, tylko oglądam": "Thank you, I am just looking",
                 "Thank you, I am just looking": "Dziękuję, tylko oglądam"
-              },
-              "vocabId": "pl-dziekuje-tylko-ogladam"
+              }
             },
             {
               "id": "pl-u10-l3-e9",
@@ -8159,13 +8198,19 @@
               "id": "pl-u13-l3-e5",
               "type": "type",
               "instruction": "Type the Polish. Marks such as ł, ś, and ó are optional.",
-              "prompt": "My foot hurts",
-              "answer": "Boli mnie stopa",
+              "prompt": "Thank you, doctor",
+              "answer": "Dziękuję, panie doktorze",
+              "accepted": [
+                "dzięki, panie doktorze"
+              ],
+              "informal": [
+                "dzięki, panie doktorze"
+              ],
               "glosses": {
-                "My foot hurts": "Boli mnie stopa",
-                "Boli mnie stopa": "My foot hurts"
+                "Thank you, doctor": "Dziękuję, panie doktorze",
+                "Dziękuję, panie doktorze": "Thank you, doctor"
               },
-              "vocabId": "pl-boli-mnie-stopa"
+              "vocabId": "pl-dziekuje-panie-doktorze"
             },
             {
               "id": "pl-u13-l3-e6",
@@ -8219,18 +8264,24 @@
                 "doktorze"
               ],
               "bank": [
+                "Źle",
                 "Proszę",
                 "Dziękuję",
-                "Źle",
+                "dzięki",
                 "panie",
                 "doktorze",
                 "się"
               ],
+              "accepted": [
+                "dzięki, panie doktorze"
+              ],
+              "informal": [
+                "dzięki, panie doktorze"
+              ],
               "glosses": {
                 "Dziękuję, panie doktorze": "Thank you, doctor",
                 "Thank you, doctor": "Dziękuję, panie doktorze"
-              },
-              "vocabId": "pl-dziekuje-panie-doktorze"
+              }
             },
             {
               "id": "pl-u13-l3-e9",
@@ -8252,14 +8303,14 @@
               "choices": [
                 "I need medicine",
                 "Where is the hospital?",
-                "Thank you, doctor",
-                "Can you help me?"
+                "Can you help me?",
+                "Call a doctor, please"
               ],
               "glosses": {
                 "I need medicine": "Potrzebuję lekarstwa",
                 "Where is the hospital?": "Gdzie jest szpital?",
-                "Thank you, doctor": "Dziękuję, panie doktorze",
                 "Can you help me?": "Czy możesz mi pomóc?",
+                "Call a doctor, please": "Proszę wezwać lekarza",
                 "Potrzebuję lekarstwa": "I need medicine"
               }
             }
@@ -13891,7 +13942,8 @@
               "glosses": {
                 "Do jutra": "See you tomorrow",
                 "See you tomorrow": "Do jutra"
-              }
+              },
+              "vocabId": "pl-do-jutra"
             },
             {
               "id": "pl-u22-l3-e4",
@@ -16308,6 +16360,16 @@
               "instruction": "Type the Polish. Marks such as ł, ś, and ó are optional.",
               "prompt": "I don't eat meat, is that all right?",
               "answer": "Nie jem mięsa, czy to w porządku?",
+              "accepted": [
+                "Nie jem mięsa, czy to spoko?",
+                "Nie jem mięsa, czy to ok?",
+                "Nie jem mięsa, czy to okej?"
+              ],
+              "informal": [
+                "Nie jem mięsa, czy to spoko?",
+                "Nie jem mięsa, czy to ok?",
+                "Nie jem mięsa, czy to okej?"
+              ],
               "glosses": {
                 "I don't eat meat, is that all right?": "Nie jem mięsa, czy to w porządku?",
                 "Nie jem mięsa, czy to w porządku?": "I don't eat meat, is that all right?"
@@ -16519,13 +16581,18 @@
               "id": "pl-u26-l3-e5",
               "type": "type",
               "instruction": "Type the Polish. Marks such as ł, ś, and ó are optional.",
-              "prompt": "Take care on the way",
-              "answer": "Uważaj po drodze",
+              "prompt": "Goodbye, and thank you for everything",
+              "answer": "Do widzenia i dziękuję za wszystko",
+              "accepted": [
+                "Do widzenia i dzięki za wszystko"
+              ],
+              "informal": [
+                "Do widzenia i dzięki za wszystko"
+              ],
               "glosses": {
-                "Take care on the way": "Uważaj po drodze",
-                "Uważaj po drodze": "Take care on the way"
-              },
-              "vocabId": "pl-uwazaj-po-drodze"
+                "Goodbye, and thank you for everything": "Do widzenia i dziękuję za wszystko",
+                "Do widzenia i dziękuję za wszystko": "Goodbye, and thank you for everything"
+              }
             },
             {
               "id": "pl-u26-l3-e6",
@@ -16581,15 +16648,22 @@
                 "wszystko"
               ],
               "bank": [
+                "wszystko",
+                "mnie",
+                "iść",
+                "Do",
                 "za",
                 "ciebie",
-                "wszystko",
-                "iść",
+                "dzięki",
                 "widzenia",
-                "mnie",
-                "Do",
                 "dziękuję",
                 "i"
+              ],
+              "accepted": [
+                "Do widzenia i dzięki za wszystko"
+              ],
+              "informal": [
+                "Do widzenia i dzięki za wszystko"
               ],
               "glosses": {
                 "Do widzenia i dziękuję za wszystko": "Goodbye, and thank you for everything",
@@ -16679,12 +16753,6 @@
       "id": "pl-dobranoc",
       "target": "Dobranoc",
       "en": "Good night",
-      "lessonId": "pl-u1-l2"
-    },
-    {
-      "id": "pl-do-jutra",
-      "target": "Do jutra",
-      "en": "See you tomorrow",
       "lessonId": "pl-u1-l2"
     },
     {
@@ -17708,9 +17776,9 @@
       "lessonId": "pl-u10-l3"
     },
     {
-      "id": "pl-biore-ten-plaszcz",
-      "target": "Biorę ten płaszcz",
-      "en": "I will take the coat",
+      "id": "pl-dziekuje-tylko-ogladam",
+      "target": "Dziękuję, tylko oglądam",
+      "en": "Thank you, I am just looking",
       "lessonId": "pl-u10-l3"
     },
     {
@@ -17723,12 +17791,6 @@
       "id": "pl-buty-sa-drogie",
       "target": "Buty są drogie",
       "en": "The shoes are expensive",
-      "lessonId": "pl-u10-l3"
-    },
-    {
-      "id": "pl-dziekuje-tylko-ogladam",
-      "target": "Dziękuję, tylko oglądam",
-      "en": "Thank you, I am just looking",
       "lessonId": "pl-u10-l3"
     },
     {
@@ -18044,21 +18106,15 @@
       "lessonId": "pl-u13-l3"
     },
     {
-      "id": "pl-boli-mnie-stopa",
-      "target": "Boli mnie stopa",
-      "en": "My foot hurts",
+      "id": "pl-dziekuje-panie-doktorze",
+      "target": "Dziękuję, panie doktorze",
+      "en": "Thank you, doctor",
       "lessonId": "pl-u13-l3"
     },
     {
       "id": "pl-zle-sie-czuje",
       "target": "Źle się czuję",
       "en": "I don't feel well",
-      "lessonId": "pl-u13-l3"
-    },
-    {
-      "id": "pl-dziekuje-panie-doktorze",
-      "target": "Dziękuję, panie doktorze",
-      "en": "Thank you, doctor",
       "lessonId": "pl-u13-l3"
     },
     {
@@ -18878,6 +18934,12 @@
       "lessonId": "pl-u22-l2"
     },
     {
+      "id": "pl-do-jutra",
+      "target": "Do jutra",
+      "en": "See you tomorrow",
+      "lessonId": "pl-u22-l3"
+    },
+    {
       "id": "pl-zobaczymy-film",
       "target": "Zobaczymy film",
       "en": "We will see a film",
@@ -19103,12 +19165,6 @@
       "id": "pl-musze-juz-isc",
       "target": "Muszę już iść",
       "en": "I have to go now",
-      "lessonId": "pl-u26-l3"
-    },
-    {
-      "id": "pl-uwazaj-po-drodze",
-      "target": "Uważaj po drodze",
-      "en": "Take care on the way",
       "lessonId": "pl-u26-l3"
     }
   ]
