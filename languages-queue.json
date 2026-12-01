@@ -1,0 +1,43 @@
+{
+  "source": "Ethnologue 2026, total speakers (L1+L2). English is the app language and is not a course. Spanish, Indonesian, Italian and Polish are already in Cairn, so they are not queued again.",
+  "updated": "2026-12-01",
+  "queue": [
+    {"id": "zh", "name": "Mandarin Chinese", "autonym": "中文", "iso639": "cmn", "millions": 1183, "status": "done"},
+    {"id": "hi", "name": "Hindi", "autonym": "हिन्दी", "iso639": "hin", "millions": 611, "status": "next"},
+    {"id": "ar", "name": "Modern Standard Arabic", "autonym": "العربية", "iso639": "arb", "millions": 335, "status": "pending", "dir": "rtl"},
+    {"id": "fr", "name": "French", "autonym": "français", "iso639": "fra", "millions": 334, "status": "pending"},
+    {"id": "bn", "name": "Bengali", "autonym": "বাংলা", "iso639": "ben", "millions": 274, "status": "pending"},
+    {"id": "pt", "name": "Portuguese", "autonym": "português", "iso639": "por", "millions": 269, "status": "pending"},
+    {"id": "ur", "name": "Urdu", "autonym": "اردو", "iso639": "urd", "millions": 246, "status": "pending", "dir": "rtl"},
+    {"id": "ru", "name": "Russian", "autonym": "русский", "iso639": "rus", "millions": 210, "status": "pending"},
+    {"id": "de", "name": "German", "autonym": "Deutsch", "iso639": "deu", "millions": 133, "status": "pending"},
+    {"id": "ja", "name": "Japanese", "autonym": "日本語", "iso639": "jpn", "millions": 126, "status": "pending"},
+    {"id": "pcm", "name": "Nigerian Pidgin", "autonym": "Naijá", "iso639": "pcm", "millions": 121, "status": "skipped", "why": "No openly licensed neural voice, and the spelling is not stable enough for a typed course yet."},
+    {"id": "mr", "name": "Marathi", "autonym": "मराठी", "iso639": "mar", "millions": 99, "status": "pending"},
+    {"id": "vi", "name": "Vietnamese", "autonym": "Tiếng Việt", "iso639": "vie", "millions": 97, "status": "pending"},
+    {"id": "te", "name": "Telugu", "autonym": "తెలుగు", "iso639": "tel", "millions": 96, "status": "pending"},
+    {"id": "sw", "name": "Swahili", "autonym": "Kiswahili", "iso639": "swh", "millions": 95, "status": "pending"},
+    {"id": "ha", "name": "Hausa", "autonym": "Hausa", "iso639": "hau", "millions": 94, "status": "pending"},
+    {"id": "tr", "name": "Turkish", "autonym": "Türkçe", "iso639": "tur", "millions": 94, "status": "pending"},
+    {"id": "pnb", "name": "Western Punjabi", "autonym": "پنجابی", "iso639": "pnb", "millions": 90, "status": "pending", "dir": "rtl", "why": "Ethnologue 2026 does not publish a split of L1 and L2. Still a real language, queued after the ones with full counts."},
+    {"id": "tl", "name": "Tagalog", "autonym": "Tagalog", "iso639": "tgl", "millions": 87, "status": "pending"},
+    {"id": "ta", "name": "Tamil", "autonym": "தமிழ்", "iso639": "tam", "millions": 86, "status": "pending"},
+    {"id": "yue", "name": "Cantonese", "autonym": "粵語", "iso639": "yue", "millions": 86, "status": "pending", "why": "Ethnologue counts Yue separately from Mandarin. Not part of the Mandarin course."},
+    {"id": "wuu", "name": "Wu Chinese", "autonym": "吴语", "iso639": "wuu", "millions": 83, "status": "pending", "why": "Separate from Mandarin. Shanghainese is the best-known variety."},
+    {"id": "fa", "name": "Persian", "autonym": "فارسی", "iso639": "pes", "millions": 82, "status": "pending", "dir": "rtl"},
+    {"id": "ko", "name": "Korean", "autonym": "한국어", "iso639": "kor", "millions": 82, "status": "pending"},
+    {"id": "am", "name": "Amharic", "autonym": "አማርኛ", "iso639": "amh", "millions": 78, "status": "pending"},
+    {"id": "th", "name": "Thai", "autonym": "ไทย", "iso639": "tha", "millions": 71, "status": "pending"},
+    {"id": "jv", "name": "Javanese", "autonym": "ꦧꦱꦗꦮ", "iso639": "jav", "millions": 69, "status": "pending"},
+    {"id": "gu", "name": "Gujarati", "autonym": "ગુજરાતી", "iso639": "guj", "millions": 62, "status": "pending"},
+    {"id": "kn", "name": "Kannada", "autonym": "ಕನ್ನಡ", "iso639": "kan", "millions": 59, "status": "pending"}
+  ],
+  "notQueued": [
+    {"name": "English", "why": "The lessons are taught from English."},
+    {"name": "Spanish", "why": "Already a Cairn course."},
+    {"name": "Indonesian", "why": "Already a Cairn course."},
+    {"name": "Italian", "why": "Already a Cairn course."},
+    {"name": "Polish", "why": "Already a Cairn course."},
+    {"name": "Egyptian Arabic, Levantine Arabic, Sudanese Arabic", "why": "Dialects. The queued Arabic course is Modern Standard Arabic, which is what learners read and what the 2026 list counts separately from the dialects."}
+  ]
+}
