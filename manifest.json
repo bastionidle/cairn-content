@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "contentVersion": 6,
-  "latestAppVersion": "1.6.0",
+  "contentVersion": 7,
+  "latestAppVersion": "1.7.0",
   "files": [
     {
       "path": "courses/es-d0d62b4dcb0e42c2.json",
@@ -27,6 +27,11 @@
       "path": "courses/zh-5e8890b6d4477245.json",
       "sha256": "5e8890b6d447724521a9c6d2f1d353ef4301a765ae02edadbc1a9130bff6b686",
       "bytes": 1306510
+    },
+    {
+      "path": "audio/cairn-config.json",
+      "sha256": "30c32a7fb6b24ec01d76139bf3b9b4cacefd0ac81331e899c0358261a28705ce",
+      "bytes": 3178
     },
     {
       "path": "audio/credits.json",
@@ -16103,5 +16108,7 @@
       "sha256": "8eeda97763670c112c9d3bc16ad81933e8a43f0ace195b2bee2679c56874c9ba",
       "bytes": 8408
     }
-  ]
+  ],
+  "signature": "695d6fce41ce26ae5ad7e76174cb2f569c484659ba074cc18ed2064507d130dc9a5cda2fa96c840dfbc03a4da836e5373ca810786c1e0dc27aa7c7fe5f45fd0d",
+  "signatureKeyId": "manifest-1"
 }

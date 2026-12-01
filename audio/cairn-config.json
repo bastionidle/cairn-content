@@ -1,0 +1,75 @@
+{
+  "economy": {
+    "dailyPebbles": 8,
+    "lessonPebbles": 4,
+    "unitPebbles": 16,
+    "xpFirst": 10,
+    "xpRetry": 5,
+    "lessonFinishXp": 10,
+    "streakPebbles": {
+      "3": 12,
+      "7": 24,
+      "14": 40,
+      "30": 60,
+      "60": 90,
+      "100": 140
+    }
+  },
+  "mastery": {
+    "questions": 12,
+    "seconds": 180,
+    "passPercent": 80
+  },
+  "goals": [10, 20, 40, 80],
+  "gating": {
+    "freeUnits": 1
+  },
+  "features": {
+    "wardrobe": true
+  },
+  "paywall": {
+    "title": "Cairn Monthly",
+    "body": "The first unit of each course is free. The rest of the trail is £0.99 a month, or a code. Pebbles, the wardrobe, and practice you already finished stay free. Cancel any time in Google Play.",
+    "productId": "cairn_monthly",
+    "basePlanId": "monthly",
+    "offerId": "",
+    "priceHint": "£0.99"
+  },
+  "home": {
+    "sections": [
+      "banners",
+      "announcements",
+      "events",
+      "notice",
+      "appearance",
+      "stats",
+      "pebbles",
+      "goals",
+      "courses",
+      "review",
+      "footer"
+    ],
+    "decoration": "",
+    "accent": "",
+    "accentNight": "",
+    "banners": [],
+    "announcements": [],
+    "events": []
+  },
+  "shop": [
+    {"id": "peb", "name": "Peb", "slot": "base", "price": 0, "shape": "peb", "colors": ["#7EC8C3", "#FFC46B", "#FFF6EA"], "blurb": "The stone stack. Always yours."},
+    {"id": "sprout", "name": "Sprout", "slot": "base", "price": 24, "shape": "sprout", "colors": ["#1FA971", "#7DDE67", "#FFF6EA"], "blurb": "A leafy friend."},
+    {"id": "lantern", "name": "Lantern", "slot": "base", "price": 28, "shape": "lantern", "colors": ["#FF8A3D", "#FFD100", "#FFF6EA"], "blurb": "A round little light."},
+    {"id": "buddy", "name": "Buddy", "slot": "base", "price": 32, "shape": "buddy", "colors": ["#7A3EBF", "#FF8FAB", "#FFF6EA"], "blurb": "A round pebble pal."},
+    {"id": "scarf", "name": "Red scarf", "slot": "wear", "price": 12, "shape": "scarf", "colors": ["#C10500", "#FFD100"], "blurb": "A warm loop of cloth."},
+    {"id": "cap", "name": "Yellow cap", "slot": "wear", "price": 14, "shape": "cap", "colors": ["#FFC400", "#1E2433"], "blurb": "A brim for sunny trails."},
+    {"id": "glasses", "name": "Round glasses", "slot": "wear", "price": 16, "shape": "glasses", "colors": ["#1E2433", "#7EC8C3"], "blurb": "Two circles, no prescription."},
+    {"id": "bow", "name": "Bow tie", "slot": "wear", "price": 12, "shape": "bow", "colors": ["#7A3EBF", "#FFD100"], "blurb": "For a tidy lesson."},
+    {"id": "pack", "name": "Backpack", "slot": "wear", "price": 18, "shape": "pack", "colors": ["#2F6FED", "#F4C542"], "blurb": "Room for a phrasebook."},
+    {"id": "ring", "name": "Gold ring", "slot": "frame", "price": 20, "shape": "ring", "colors": ["#F4C542", "#FFFFFF"], "blurb": "A bright circle."},
+    {"id": "wreath", "name": "Leaf wreath", "slot": "frame", "price": 22, "shape": "wreath", "colors": ["#1FA971", "#7DDE67"], "blurb": "Leaves, not a score."},
+    {"id": "stars", "name": "Star frame", "slot": "frame", "price": 26, "shape": "stars", "colors": ["#FFD100", "#7A3EBF"], "blurb": "A few small stars."}
+  ],
+  "minSupportedVersion": "",
+  "softUpdateVersion": ""
+}
