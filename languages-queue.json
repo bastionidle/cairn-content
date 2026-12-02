@@ -1,10 +1,10 @@
 {
   "source": "Ethnologue 2026, total speakers (L1+L2). English is the app language and is not a course. Spanish, Indonesian, Italian and Polish are already in Cairn, so they are not queued again.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "queue": [
     {"id": "zh", "name": "Mandarin Chinese", "autonym": "中文", "iso639": "cmn", "millions": 1183, "status": "done"},
-    {"id": "hi", "name": "Hindi", "autonym": "हिन्दी", "iso639": "hin", "millions": 611, "status": "next"},
-    {"id": "ar", "name": "Modern Standard Arabic", "autonym": "العربية", "iso639": "arb", "millions": 335, "status": "pending", "dir": "rtl"},
+    {"id": "hi", "name": "Hindi", "autonym": "हिन्दी", "iso639": "hin", "millions": 611, "status": "done"},
+    {"id": "ar", "name": "Modern Standard Arabic", "autonym": "العربية", "iso639": "arb", "millions": 335, "status": "next", "dir": "rtl"},
     {"id": "fr", "name": "French", "autonym": "français", "iso639": "fra", "millions": 334, "status": "pending"},
     {"id": "bn", "name": "Bengali", "autonym": "বাংলা", "iso639": "ben", "millions": 274, "status": "pending"},
     {"id": "pt", "name": "Portuguese", "autonym": "português", "iso639": "por", "millions": 269, "status": "pending"},

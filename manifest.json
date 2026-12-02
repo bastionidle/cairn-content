@@ -1,12 +1,17 @@
 {
   "format": 1,
-  "contentVersion": 7,
+  "contentVersion": 9,
   "latestAppVersion": "1.7.0",
   "files": [
     {
       "path": "courses/es-d0d62b4dcb0e42c2.json",
       "sha256": "d0d62b4dcb0e42c2bfd186e4c07fc20545e5ecffa875192411a12be9ad458fc4",
       "bytes": 1143795
+    },
+    {
+      "path": "courses/hi-a92009d90169efd4.json",
+      "sha256": "a92009d90169efd4080643f341c30eda241728c9c84f47785423625a98827da7",
+      "bytes": 1587663
     },
     {
       "path": "courses/id-4cfbabc507f36964.json",
@@ -30,13 +35,13 @@
     },
     {
       "path": "audio/cairn-config.json",
-      "sha256": "30c32a7fb6b24ec01d76139bf3b9b4cacefd0ac81331e899c0358261a28705ce",
-      "bytes": 3178
+      "sha256": "b466fd26ed1ca417509e71bd25f935d0e5bc49adbca25e2566fd08233a1376a8",
+      "bytes": 4094
     },
     {
       "path": "audio/credits.json",
-      "sha256": "85feb161cb4ddc3074102265c95af35b11776e25473157fd97d9c223d16db201",
-      "bytes": 219111
+      "sha256": "20748c4f1671754ee76d3b79c57604754795c40b0d39a428e29759f22f10e2d3",
+      "bytes": 220062
     },
     {
       "path": "audio/es/0010f3805feb8070-2eb58dc2.ogg",
@@ -16109,6 +16114,6 @@
       "bytes": 8408
     }
   ],
-  "signature": "695d6fce41ce26ae5ad7e76174cb2f569c484659ba074cc18ed2064507d130dc9a5cda2fa96c840dfbc03a4da836e5373ca810786c1e0dc27aa7c7fe5f45fd0d",
+  "signature": "075913319b4a3fbef992a6d2ee51bcfd8e015e35c7c58e970ef0bd6bf62fa7b4e934ad026a06d64cdafb5bb772ebfba4eadf68a6a0b967e119ee52a7e7ef4e0b",
   "signatureKeyId": "manifest-1"
 }

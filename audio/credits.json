@@ -76,6 +76,18 @@
         "Hi-Fi TTS: CC BY 4.0, Bakhturina, Lavrukhin, Ginsburg, and Zhang, 2021. https://www.openslr.org/109/",
         "Engine: Piper, https://github.com/OHF-Voice/piper1-gpl"
       ]
+    },
+    {
+      "courseId": "hi",
+      "language": "Hindi",
+      "bundled": false,
+      "speaker": null,
+      "license": "Device text-to-speech",
+      "summary": "No bundled voice. The published Piper Hindi voices are not cleared for a commercial course: priyamvada and pratham are trained on CC BY-NC-SA 4.0 recordings from the AI4Bharat IndicNLP corpus, and rohan is trained on IIT Madras IndicTTS data and fine-tuned from a non-commercial voice. Hindi uses this phone's own voice when one is installed, and shows the words when it is not.",
+      "attribution": [
+        "Not bundled. Piper hi_IN-priyamvada-medium and hi_IN-pratham-medium were rejected: MODEL_CARD license is CC BY-NC-SA 4.0 (https://huggingface.co/rhasspy/piper-voices/blob/main/hi/hi_IN/priyamvada/medium/MODEL_CARD).",
+        "Piper hi_IN-rohan-medium was rejected: it is trained on the IIT Madras IndicTTS corpus and fine-tuned from a non-commercial voice."
+      ]
     }
   ],
   "clips": {
