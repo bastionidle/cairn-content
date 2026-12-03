@@ -88,6 +88,17 @@
         "Not bundled. Piper hi_IN-priyamvada-medium and hi_IN-pratham-medium were rejected: MODEL_CARD license is CC BY-NC-SA 4.0 (https://huggingface.co/rhasspy/piper-voices/blob/main/hi/hi_IN/priyamvada/medium/MODEL_CARD).",
         "Piper hi_IN-rohan-medium was rejected: it is trained on the IIT Madras IndicTTS corpus and fine-tuned from a non-commercial voice."
       ]
+    },
+    {
+      "courseId": "ar",
+      "language": "Arabic",
+      "bundled": false,
+      "speaker": null,
+      "license": "Device text-to-speech",
+      "summary": "No bundled voice. The Piper voice ar_JO-kareem-medium is fine-tuned from the non-commercial Lessac base, and its dataset card only says to see a GitHub repo that states no licence. Arabic uses this phone's own voice when one is installed, and shows the words when it is not.",
+      "attribution": [
+        "Not bundled. Piper ar_JO-kareem-medium was rejected: MODEL_CARD says it is finetuned from the U.S. English lessac voice, which is not cleared for commercial use, and the dataset https://github.com/AliMokhammad/arabicttstrain/ states no licence."
+      ]
     }
   ],
   "clips": {
