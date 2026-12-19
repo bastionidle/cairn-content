@@ -274,6 +274,17 @@
       "attribution": [
         "Not bundled. Western Punjabi uses the phone's own text-to-speech voice so the content repo stays under the size cap."
       ]
+    },
+    {
+      "courseId": "tl",
+      "language": "Tagalog",
+      "bundled": false,
+      "speaker": null,
+      "license": "Device text-to-speech",
+      "summary": "No bundled voice. Tagalog uses this phone's own voice when one is installed, and shows the words when it is not, so the content repo stays under the size cap.",
+      "attribution": [
+        "Not bundled. Tagalog uses the phone's own text-to-speech voice so the content repo stays under the size cap."
+      ]
     }
   ],
   "clips": {
