@@ -151,6 +151,19 @@
         "Engine: Piper, https://github.com/OHF-Voice/piper1-gpl",
         "Model card: https://huggingface.co/rhasspy/piper-voices/blob/main/pt/pt_BR/faber/medium/MODEL_CARD"
       ]
+    },
+    {
+      "courseId": "ur",
+      "language": "Urdu",
+      "bundled": false,
+      "speaker": null,
+      "license": "Device text-to-speech",
+      "summary": "No bundled voice. Piper ur_PK-fasih-medium is fine-tuned from the Hindi Rohan voice, which is not cleared for commercial use. ur_PK-aegis_female-medium is fine-tuned from Fasih and does not state a dataset license. Recorded clips would also push the content repo over the 45 MB size cap. Urdu uses this phone's own voice when one is installed, and shows the words when it is not.",
+      "attribution": [
+        "Not bundled. Piper ur_PK-fasih-medium was rejected: its model card says it was fine-tuned from the Hindi Rohan checkpoint, and Rohan is not cleared for commercial use.",
+        "Not bundled. Piper ur_PK-aegis_female-medium was rejected: its model card says it was fine-tuned from Fasih, and it does not name a dataset or a data license.",
+        "Recorded Urdu clips were also left out so the content repo stays under 45 MB."
+      ]
     }
   ],
   "clips": {

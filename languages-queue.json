@@ -1,6 +1,6 @@
 {
   "source": "Ethnologue 2026, total speakers (L1+L2). English is the app language and is not a course. Spanish, Indonesian, Italian and Polish are already in Cairn, so they are not queued again.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-19",
   "queue": [
     {"id": "zh", "name": "Mandarin Chinese", "autonym": "中文", "iso639": "cmn", "millions": 1183, "status": "done"},
     {"id": "hi", "name": "Hindi", "autonym": "हिन्दी", "iso639": "hin", "millions": 611, "status": "done"},
@@ -8,8 +8,8 @@
     {"id": "fr", "name": "French", "autonym": "français", "iso639": "fra", "millions": 334, "status": "done"},
     {"id": "bn", "name": "Bengali", "autonym": "বাংলা", "iso639": "ben", "millions": 274, "status": "done"},
     {"id": "pt", "name": "Portuguese", "autonym": "português", "iso639": "por", "millions": 269, "status": "done"},
-    {"id": "ur", "name": "Urdu", "autonym": "اردو", "iso639": "urd", "millions": 246, "status": "next", "dir": "rtl"},
-    {"id": "ru", "name": "Russian", "autonym": "русский", "iso639": "rus", "millions": 210, "status": "pending"},
+    {"id": "ur", "name": "Urdu", "autonym": "اردو", "iso639": "urd", "millions": 246, "status": "done", "dir": "rtl"},
+    {"id": "ru", "name": "Russian", "autonym": "русский", "iso639": "rus", "millions": 210, "status": "next"},
     {"id": "de", "name": "German", "autonym": "Deutsch", "iso639": "deu", "millions": 133, "status": "pending"},
     {"id": "ja", "name": "Japanese", "autonym": "日本語", "iso639": "jpn", "millions": 126, "status": "pending"},
     {"id": "pcm", "name": "Nigerian Pidgin", "autonym": "Naijá", "iso639": "pcm", "millions": 121, "status": "skipped", "why": "No openly licensed neural voice, and the spelling is not stable enough for a typed course yet."},
