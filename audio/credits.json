@@ -164,6 +164,17 @@
         "Not bundled. Piper ur_PK-aegis_female-medium was rejected: its model card says it was fine-tuned from Fasih, and it does not name a dataset or a data license.",
         "Recorded Urdu clips were also left out so the content repo stays under 45 MB."
       ]
+    },
+    {
+      "courseId": "ru",
+      "language": "Russian",
+      "bundled": false,
+      "speaker": null,
+      "license": "Device text-to-speech",
+      "summary": "No bundled voice. Recorded Russian clips would push the content repo over the 45 MB size cap, so Russian uses this phone's own voice when one is installed, and shows the words when it is not.",
+      "attribution": [
+        "Not bundled. Russian uses the phone's own text-to-speech voice so the content repo stays under 45 MB."
+      ]
     }
   ],
   "clips": {
