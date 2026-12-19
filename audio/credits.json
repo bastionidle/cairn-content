@@ -329,6 +329,17 @@
       "attribution": [
         "Not bundled. Persian uses the phone's own text-to-speech voice so the content repo stays under the size cap."
       ]
+    },
+    {
+      "courseId": "ko",
+      "language": "Korean",
+      "bundled": false,
+      "speaker": null,
+      "license": "Device text-to-speech",
+      "summary": "No bundled voice. Korean uses this phone's own voice when one is installed, and shows the words when it is not, so the content repo stays under the size cap.",
+      "attribution": [
+        "Not bundled. Korean uses the phone's own text-to-speech voice so the content repo stays under the size cap."
+      ]
     }
   ],
   "clips": {
