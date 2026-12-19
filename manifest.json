@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "contentVersion": 27,
+  "contentVersion": 28,
   "latestAppVersion": "1.7.0",
   "files": [
     {
@@ -4030,8 +4030,8 @@
     },
     {
       "path": "audio/credits.json",
-      "sha256": "74a27d1e1f3d96e65fb4504cad00776ffb0a61c4ca27c9613b302c02caac824e",
-      "bytes": 412804
+      "sha256": "7bb4c40bced60a440e18f50a2ce9707cf319710d066e080e987893d454359456",
+      "bytes": 413298
     },
     {
       "path": "audio/es/0010f3805feb8070-2eb58dc2.ogg",
@@ -28254,6 +28254,11 @@
       "bytes": 578742
     },
     {
+      "path": "courses/wuu-8da7a86562cf510a.json",
+      "sha256": "8da7a86562cf510a164b7d78028b0c1a7b7a34ce311dc52913dc62562ff9a3d9",
+      "bytes": 669684
+    },
+    {
       "path": "courses/yue-4d459c9100172eba.json",
       "sha256": "4d459c9100172ebac8a8e57f1e232809df824de2ab30562c37ea70f90b975cb5",
       "bytes": 741995
@@ -28264,6 +28269,6 @@
       "bytes": 671567
     }
   ],
-  "signature": "971f3c5bbfa68910a9d6ba3c6742111948999db3935754735eedd31fbe1aafdba4e7a4346fa7a071cd5dad2a67550b17ce8e7d7e36db96716bdc10f26c32a103",
+  "signature": "b66f637644c45694112d551ae308e4cff1e0b9e50a37a03e40f2245ff4df9ed20c1beaeadac51128897c9212225b5f0355cc18b581f3591bc2f040c2df54380d",
   "signatureKeyId": "manifest-1"
 }
